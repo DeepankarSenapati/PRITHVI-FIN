@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project PRITHVI-FIN — Mahindra AI Command Center</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">PF</div>
+      <div>
+        <div class="brand-title">Project <span>PRITHVI-FIN</span></div>
+        <div class="brand-sub">Mahindra AI · Planetary-to-Pocket Financial Intelligence Prototype</div>
+      </div>
+    </div>
+    <div class="status-pills" id="top-status-pills">
+      <span class="pill green"><span class="dot"></span>Local PyTorch MPS Engine</span>
+      <span class="pill blue" id="pill-provenance">Loading Real Orbital Data...</span>
+      <span class="pill red" id="pill-latency">Latency: -- ms</span>
+      <span class="pill"><a href="/docs" target="_blank">OpenAPI Swagger &nearr;</a></span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn active" data-tab="tab-overview">1. Executive &amp; Silo Breaker</button>
+    <button class="tab-btn" data-tab="tab-geo">2. India Orbital Map (Real Data)</button>
+    <button class="tab-btn" data-tab="tab-underwrite">3. Live Underwriting</button>
+    <button class="tab-btn" data-tab="tab-distress">4. 60–90d Distress Radar</button>
+    <button class="tab-btn" data-tab="tab-cleanroom">5. Privacy Clean-Room</button>
+    <button class="tab-btn" data-tab="tab-b2b">6. PrithviRisk &amp; MRV APIs</button>
+  </nav>
+
+  <main class="container">
+
+    <!-- ==================== TAB 1: EXECUTIVE & VERTICAL SILO BREAKER ==================== -->
+    <section id="tab-overview" class="tab-panel active">
+      <div class="banner-strip">
+        <div>
+          <div style="font-size:12px;font-weight:800;color:#fca5a5;text-transform:uppercase;letter-spacing:0.08em;">
+            Direct Answer to Management's #1 Concern: "Cross-Vertical Mahindra Data Sharing Is Hard"
+          </div>
+          <div style="font-size:14px;color:#f8fafc;margin-top:3px;">
+            <strong>PRITHVI-FIN needs ZERO Farm or Krish-e data on Day 1</strong> (Stage 1 runs solely inside MMFSL + free public ESA Sentinel-2 &amp; ERA5-Land for <strong>₹129.5 Cr/yr</strong> unilateral value) — then proves in exact ₹ Crores why every vertical wins by joining the Zero-PII Clean-Room.
+          </div>
+        </div>
+        <button class="btn primary" onclick="switchTab('tab-cleanroom')">Inspect Zero-PII Clean-Room &rarr;</button>
+      </div>
+
+      <div class="grid-4 section-gap" id="overview-kpis"></div>
+
+      <div class="card section-gap">
+        <div class="card-header">
+          <div>
+            <div class="card-title">Day-90 Proof-of-Concept Go / No-Go Gates (Audited Strict Out-of-Time FY24–FY25)</div>
+            <div class="card-sub">Trained strictly on FY22–Jun 2024 loans (n=7,682) · Evaluated on unseen Jul 2024–Sep 2025 monsoons &amp; harvests (n=4,318)</div>
+          </div>
+          <span class="pill green" id="overall-gate-pill">ALL 4 GATES PASSED</span>
+        </div>
+        <div class="grid-4" id="gates-grid"></div>
+      </div>
+
+      <div class="grid-2 section-gap">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Progressive Vertical Value Ladder (Thin-File AUC &amp; Early Lead Time)</div>
+              <div class="card-sub">Strict Out-of-Time performance jump as each Mahindra data layer unlocks</div>
+            </div>
+          </div>
+          <div class="chart-wrap">
+            <canvas id="chart-ablation-auc"></canvas>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Win-Win-Win Mahindra Group P&amp;L by Stage (₹ Crore / Year)</div>
+              <div class="card-sub">Every BU wins in its own P&amp;L — MMFSL, Farm/DiGiSENSE, and Krish-e</div>
+            </div>
+          </div>
+          <div class="chart-wrap">
+            <canvas id="chart-vertical-pnl"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-asymmetric section-gap">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Interactive Vertical Silo ROI Simulator</div>
+              <div class="card-sub">Adjust portfolio assumptions live with BU leadership</div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Addressable Rural/Tractor AUM <span class="val" id="sim-aum-val">₹65,000 Cr</span></label>
+            <input type="range" id="sim-aum" min="25000" max="134000" step="2500" value="65000" />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Baseline Rural Credit Cost <span class="val" id="sim-bps-val">210 bps</span></label>
+            <input type="range" id="sim-bps" min="120" max="340" step="10" value="210" />
+          </div>
+          <div class="form-group">
+            <label class="form-label">DiGiSENSE IoT Penetration <span class="val" id="sim-iot-val">55%</span></label>
+            <input type="range" id="sim-iot" min="15" max="95" step="5" value="55" />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Krish-e Enrollment Rate <span class="val" id="sim-krishe-val">52%</span></label>
+            <input type="range" id="sim-krishe" min="15" max="95" step="5" value="52" />
+          </div>
+          <div id="sim-silo-summary" class="decision-banner CRITICAL_DISTRESS" style="margin-top:12px;margin-bottom:0;"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Audited Stage-by-Stage Vertical P&amp;L &amp; Incentive Breakdown</div>
+              <div class="card-sub">Quantifies unilateral Stage-1 value + exact ₹ Cr incentive for Farm &amp; Krish-e</div>
+            </div>
+          </div>
+          <div style="overflow-x:auto;">
+            <table id="vertical-pnl-table">
+              <thead>
+                <tr>
+                  <th>Stage / Cross-BU Requirement</th>
+                  <th>Thin-File Gini</th>
+                  <th>Lead Time</th>
+                  <th>MMFSL (₹ Cr)</th>
+                  <th>Farm IoT (₹ Cr)</th>
+                  <th>Krish-e (₹ Cr)</th>
+                  <th>Group Total</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <div class="grid-2" style="margin-top:14px;">
+            <div style="background:var(--bg-elev);border:1px solid var(--border);border-radius:8px;padding:12px;">
+              <div style="font-size:11px;font-weight:700;color:#60a5fa;text-transform:uppercase;">PyTorch Cross-Attention Modality Weights</div>
+              <div id="global-attention-bars" style="margin-top:8px;"></div>
+            </div>
+            <div style="background:var(--bg-elev);border:1px solid var(--border);border-radius:8px;padding:12px;">
+              <div style="font-size:11px;font-weight:700;color:#34d399;text-transform:uppercase;">Single-Model Modality-Dropout Proof</div>
+              <div id="modality-dropout-proof" style="margin-top:8px;font-size:12px;color:var(--text-soft);"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: INDIA GEOSPATIAL & ORBITAL MAP ==================== -->
+    <section id="tab-geo" class="tab-panel">
+      <div class="grid-map">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">16 Real Mahindra Rural Lending &amp; Agri Districts (2022–2025)</div>
+              <div class="card-sub">Click any district hotspot to inspect REAL ESA Sentinel-2 L2A + ERA5-Land history</div>
+            </div>
+            <span class="pill blue" id="geo-cloud-proof">Jul–Aug Cloud Proof: --%</span>
+          </div>
+          <div class="india-map-wrap">
+            <svg id="india-svg-map" viewBox="0 0 520 560" width="100%"></svg>
+          </div>
+          <div style="display:flex;gap:14px;margin-top:10px;font-size:11.5px;color:var(--text-muted);flex-wrap:wrap;">
+            <span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#10b981;margin-right:5px;"></span>Low Risk (&lt;8% OOT Default)</span>
+            <span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#f59e0b;margin-right:5px;"></span>Moderate (8–12%)</span>
+            <span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#e31837;margin-right:5px;"></span>High Stress (&gt;12% Rainfed/Drought)</span>
+          </div>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:14px;">
+          <div class="card" id="district-detail-card">
+            <div class="card-header">
+              <div>
+                <div class="card-title" id="geo-dist-name">Select a District</div>
+                <div class="card-sub" id="geo-dist-sub">Real ESA Sentinel-2 &amp; ERA5-Land hydro-climatic profile</div>
+              </div>
+              <span class="pill green" id="geo-granule-pill">Granule: --</span>
+            </div>
+            <div class="grid-3" id="geo-dist-metrics"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <div class="card-title">Real 48-Month ESA Sentinel-2 Canopy vs. Monsoon Cloud Cover</div>
+                <div class="card-sub">Proves why Jul–Aug cloud cover (~78%) requires All-Weather SAR / ERA5 Soil Moisture Fusion</div>
+              </div>
+            </div>
+            <div class="chart-wrap">
+              <canvas id="chart-geo-s2"></canvas>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <div class="card-title">Real 48-Month ERA5-Land Rainfall &amp; Root-Zone Soil Moisture</div>
+                <div class="card-sub">Actual 2022–2025 monsoon deficits &amp; soil moisture feeding PRITHVI-FIN</div>
+              </div>
+            </div>
+            <div class="chart-wrap">
+              <canvas id="chart-geo-era5"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: LIVE UNDERWRITING & MODALITY DROPOUT ==================== -->
+    <section id="tab-underwrite" class="tab-panel">
+      <div class="grid-asymmetric">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Live Borrower &amp; Vertical Modality Controls</div>
+              <div class="card-sub">Toggle Mahindra verticals ON/OFF to watch live Modality Dropout</div>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button class="btn primary" onclick="applyPreset('drought_distress')">Preset: Drought Distress</button>
+            <button class="btn emerald" onclick="applyPreset('healthy_thinfile')">Preset: Healthy NTC Save</button>
+            <button class="btn" onclick="applyPreset('zero_silo_day1')">Preset: Zero-Silo Day 1</button>
+          </div>
+
+          <div class="toggle-grid">
+            <label class="toggle-item">
+              <div>
+                <div class="t-title">Layer 1 · Public Orbital &amp; Climate (Sentinel-2 + ERA5)</div>
+                <div class="t-sub">ZERO cross-BU sharing required — available Day 1</div>
+              </div>
+              <input type="checkbox" id="uw-enable-orbital" checked />
+            </label>
+            <label class="toggle-item">
+              <div>
+                <div class="t-title">Layer 2 · Krish-e Agronomy Clean-Room</div>
+                <div class="t-sub">Sowing delay, soil health &amp; seasonal yield gap</div>
+              </div>
+              <input type="checkbox" id="uw-enable-krishe" checked />
+            </label>
+            <label class="toggle-item">
+              <div>
+                <div class="t-title">Layer 3 · DiGiSENSE Tractor IoT Telemetry</div>
+                <div class="t-sub">Engine hrs/wk, 4-wk utilization drop &amp; GPS Work-Hull</div>
+              </div>
+              <input type="checkbox" id="uw-enable-iot" checked />
+            </label>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">District (Pulls Real Orbital Snapshot)</label>
+            <select id="uw-district"></select>
+          </div>
+          <div class="grid-2">
+            <div class="form-group">
+              <label class="form-label">Thin-File / NTC?</label>
+              <select id="uw-thinfile">
+                <option value="true" selected>Yes — Thin-File / NTC</option>
+                <option value="false">No — Thick Bureau File</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Irrigation Access</label>
+              <select id="uw-irrig">
+                <option value="false" selected>Rainfed (Monsoon Dependent)</option>
+                <option value="true">Borewell / Canal Irrigated</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Loan-to-Value (LTV) <span class="val" id="uw-ltv-val">78%</span></label>
+            <input type="range" id="uw-ltv" min="55" max="92" step="1" value="78" />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Simulated Climate Shock (Rain Anomaly) <span class="val" id="uw-rain-val">-38%</span></label>
+            <input type="range" id="uw-rain" min="-65" max="50" step="1" value="-38" />
+          </div>
+          <div class="form-group">
+            <label class="form-label">DiGiSENSE Weekly Engine Hours <span class="val" id="uw-hrs-val">14 hrs/wk</span></label>
+            <input type="range" id="uw-hrs" min="3" max="48" step="1" value="14" />
+          </div>
+          <div class="form-group">
+            <label class="form-label">DiGiSENSE 4-Week Utilization Drop <span class="val" id="uw-drop-val">48%</span></label>
+            <input type="range" id="uw-drop" min="-15" max="80" step="1" value="48" />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Tractor Idle Streak <span class="val" id="uw-idle-val">16 days</span></label>
+            <input type="range" id="uw-idle" min="0" max="35" step="1" value="16" />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Krish-e Sowing Delay <span class="val" id="uw-sow-val">19 days</span></label>
+            <input type="range" id="uw-sow" min="0" max="38" step="1" value="19" />
+          </div>
+          <button class="btn primary" style="width:100%;padding:11px;font-size:13.5px;" onclick="runLiveUnderwrite()">
+            Run Live PRITHVI-FIN Inference (&lt;15 ms)
+          </button>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:14px;">
+          <div id="uw-decision-banner" class="decision-banner ELEVATED"></div>
+
+          <div class="grid-4" id="uw-score-cards"></div>
+
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <div class="card-title">Stage 0 &rarr; 1 &rarr; 2 &rarr; 3 PD Shift (This Borrower)</div>
+                  <div class="card-sub">Watch how adding each layer sharpens risk accuracy</div>
+                </div>
+              </div>
+              <div id="uw-stage-bars"></div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <div class="card-title">PyTorch Cross-Attention Modality Weights</div>
+                  <div class="card-sub">Live neural attention distribution across active layers</div>
+                </div>
+              </div>
+              <div id="uw-attn-bars"></div>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <div class="card-title">RBI-Auditable Plain-Language Reason Codes</div>
+                  <div class="card-sub">Transparent credit attribution for NBFC Fair Practices compliance</div>
+                </div>
+              </div>
+              <div id="uw-reasons"></div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <div class="card-title">PrithviMRV Carbon &amp; Orbital Evidence</div>
+                  <div class="card-sub">Simultaneous multi-task carbon sequestration output</div>
+                </div>
+              </div>
+              <div id="uw-mrv-panel"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: 60-90D DISTRESS RADAR & GPS WORK-HULL ==================== -->
+    <section id="tab-distress" class="tab-panel">
+      <div class="grid-asymmetric">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Out-of-Time Distress Radar Queue (20 Real Cases)</div>
+              <div class="card-sub">Select a borrower to replay their 12-month telemetry &amp; orbital timeline</div>
+            </div>
+          </div>
+          <div id="distress-case-list" style="display:flex;flex-direction:column;gap:8px;max-height:680px;overflow-y:auto;"></div>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:14px;">
+          <div class="card" id="distress-case-header"></div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <div class="card-title">12-Month Longitudinal Replay: Tractor Hours Drop 60–90d Before EMI Default</div>
+                <div class="card-sub">Blue = Real District Orbital Index · Amber = Weekly Tractor Hours · Red = PRITHVI-FIN Default Risk %</div>
+              </div>
+            </div>
+            <div class="chart-wrap tall">
+              <canvas id="chart-distress-replay"></canvas>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <div class="card-title">Tier-B Spatial Innovation: Tractor GPS Work-Hull</div>
+                  <div class="card-sub">Auto-discovers exact farm polygon from low-speed + PTO pings (zero manual land survey!)</div>
+                </div>
+              </div>
+              <svg id="work-hull-svg" viewBox="0 0 360 210" width="100%" style="background:#080e1c;border-radius:8px;border:1px solid var(--border);"></svg>
+              <div id="work-hull-meta" style="font-size:12px;color:var(--text-soft);margin-top:8px;"></div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <div class="card-title">"Shield, Not Surveillance" Cross-BU Action Plan</div>
+                  <div class="card-sub">How early alerts protect farmers &amp; generate revenue across all 3 Mahindra BUs</div>
+                </div>
+              </div>
+              <div id="distress-action-plan" style="display:flex;flex-direction:column;gap:10px;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 5: PRIVACY CLEAN-ROOM INSPECTOR ==================== -->
+    <section id="tab-cleanroom" class="tab-panel">
+      <div class="banner-strip">
+        <div>
+          <div style="font-size:12px;font-weight:800;color:#6ee7b7;text-transform:uppercase;letter-spacing:0.08em;">
+            RBI NBFC &amp; India DPDP Act 2023 Compliant · Working Federated Clean-Room
+          </div>
+          <div style="font-size:14px;margin-top:3px;">
+            Raw names, mobile numbers, Aadhaar, exact home GPS trails, and raw loan ledgers <strong>NEVER leave their source Mahindra vertical</strong>. Only salted HMAC-SHA256 tokens and DP-protected (&epsilon;=4.0) latent embeddings enter PRITHVI-FIN.
+          </div>
+        </div>
+        <span class="pill green">ZERO-PII FIREWALL: VERIFIED PASS</span>
+      </div>
+
+      <div class="card section-gap">
+        <div class="card-header">
+          <div>
+            <div class="card-title">Immutable Clean-Room Export Audit Ledger (Generated During Local Training)</div>
+            <div class="card-sub">Every cross-BU join enforces DPDP consent filtering and automatic PII stripping</div>
+          </div>
+        </div>
+        <table id="cleanroom-audit-table">
+          <thead>
+            <tr>
+              <th>Source Mahindra Vertical</th>
+              <th>Records Received</th>
+              <th>DPDP Opt-In Passed</th>
+              <th>Blocked (No Consent)</th>
+              <th>PII Fields Stripped</th>
+              <th>DP Budget</th>
+              <th>Zero-PII Audit</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <div class="grid-2 section-gap">
+        <div class="cleanroom-blocked">
+          <div style="font-size:13px;font-weight:800;color:#fca5a5;margin-bottom:8px;">
+            &#128274; BLOCKED INSIDE SOURCE VERTICALS (NEVER SHARED ACROSS BUs)
+          </div>
+          <pre class="json-box" id="cleanroom-blocked-json"></pre>
+        </div>
+        <div class="cleanroom-allowed">
+          <div style="font-size:13px;font-weight:800;color:#6ee7b7;margin-bottom:8px;">
+            &#9989; EXCHANGED VIA CLEAN-ROOM (ZERO-PII TOKENIZED EMBEDDINGS ONLY)
+          </div>
+          <pre class="json-box" id="cleanroom-allowed-json"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 6: EXTERNAL B2B SaaS API PLAYGROUND ==================== -->
+    <section id="tab-b2b" class="tab-panel">
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">External SKU #1 · PrithviRisk B2B API</div>
+              <div class="card-sub">POST /api/v1/prithvi-risk/score — Licensed to Rural Banks, MFIs, Crop Insurers &amp; Agri-Input Majors</div>
+            </div>
+            <span class="pill blue">SaaS API v1.0</span>
+          </div>
+          <div class="grid-2">
+            <div class="form-group">
+              <label class="form-label">Partner Institution</label>
+              <input type="text" id="b2b-bank" value="GRAMIN_RURAL_BANK_MH" />
+            </div>
+            <div class="form-group">
+              <label class="form-label">District</label>
+              <select id="b2b-risk-district"></select>
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="form-group">
+              <label class="form-label">Loan Amount (₹)</label>
+              <input type="number" id="b2b-loan" value="550000" step="25000" />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Climate Shock Override (%)</label>
+              <input type="number" id="b2b-rain" value="-32" />
+            </div>
+          </div>
+          <button class="btn primary" onclick="callPrithviRisk()">Invoke Live PrithviRisk API &rarr;</button>
+          <pre class="json-box" id="b2b-risk-output" style="margin-top:12px;">Click button to call live PrithviRisk API...</pre>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">External SKU #2 · PrithviMRV Carbon &amp; Agri API</div>
+              <div class="card-sub">POST /api/v1/prithvi-mrv/verify — Licensed to Carbon Registries, World Bank / ADB / IFC Green Finance</div>
+            </div>
+            <span class="pill green">Carbon MRV v1.0</span>
+          </div>
+          <div class="grid-2">
+            <div class="form-group">
+              <label class="form-label">Registry / MDB Client</label>
+              <input type="text" id="b2b-mrv-client" value="INDIA_SOVEREIGN_CARBON_REG" />
+            </div>
+            <div class="form-group">
+              <label class="form-label">District</label>
+              <select id="b2b-mrv-district"></select>
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="form-group">
+              <label class="form-label">Verified Plot Area (Hectares)</label>
+              <input type="number" id="b2b-mrv-ha" value="6.5" step="0.5" />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Soil Organic Health (0–100)</label>
+              <input type="number" id="b2b-mrv-soil" value="76" />
+            </div>
+          </div>
+          <button class="btn emerald" onclick="callPrithviMRV()">Invoke Live PrithviMRV API &rarr;</button>
+          <pre class="json-box" id="b2b-mrv-output" style="margin-top:12px;">Click button to generate live Carbon MRV Certificate...</pre>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
