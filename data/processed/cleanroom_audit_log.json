@@ -1,0 +1,31 @@
+[
+  {
+    "timestamp_utc": "2026-12-12T04:48:54.113511+00:00",
+    "source_vertical": "Mahindra Farm Equipment (DiGiSENSE)",
+    "target_vertical": "PRITHVI-FIN Clean-Room",
+    "records_received": 12000,
+    "records_consented": 6556,
+    "records_blocked_no_consent": 5444,
+    "pii_fields_stripped": [
+      "raw_gps_lat",
+      "raw_gps_lon",
+      "tractor_vin"
+    ],
+    "dp_epsilon": 4.0,
+    "zero_pii_verified": true
+  },
+  {
+    "timestamp_utc": "2026-12-12T04:48:54.119640+00:00",
+    "source_vertical": "Mahindra Krish-e Agronomy",
+    "target_vertical": "PRITHVI-FIN Clean-Room",
+    "records_received": 12000,
+    "records_consented": 6181,
+    "records_blocked_no_consent": 5819,
+    "pii_fields_stripped": [
+      "phone_number",
+      "tractor_vin"
+    ],
+    "dp_epsilon": 4.0,
+    "zero_pii_verified": true
+  }
+]

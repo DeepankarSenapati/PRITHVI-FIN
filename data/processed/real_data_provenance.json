@@ -1,0 +1,58 @@
+{
+  "generated_utc": "2026-12-12T04:47:59.483662+00:00",
+  "date_range": [
+    "2022-01-01",
+    "2025-12-31"
+  ],
+  "district_count": 16,
+  "monthly_records": 768,
+  "daily_era5_records_ingested": 23376,
+  "sentinel2_l2a_granules_ingested": 6044,
+  "sources": [
+    {
+      "name": "Open-Meteo Historical ERA5-Land Archive",
+      "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+      "variables": [
+        "precipitation_sum",
+        "temperature_2m_max",
+        "temperature_2m_min",
+        "temperature_2m_mean",
+        "et0_fao_evapotranspiration",
+        "shortwave_radiation_sum",
+        "soil_moisture_0_to_7cm",
+        "soil_moisture_7_to_28cm"
+      ]
+    },
+    {
+      "name": "ESA Copernicus Sentinel-2 L2A via AWS Earth Search STAC",
+      "endpoint": "https://earth-search.aws.element84.com/v1/search",
+      "variables": [
+        "eo:cloud_cover",
+        "s2:vegetation_percentage",
+        "s2:not_vegetated_percentage",
+        "s2:water_percentage",
+        "s2:product_uri"
+      ]
+    }
+  ],
+  "sample_verified_granules": {
+    "MH_NASHIK": "S2B_43QCB_20250903_0_L2A",
+    "MH_LATUR": "S2A_43QFA_20250105_0_L2A",
+    "MH_AHMEDNAGAR": "S2C_43QDB_20250617_0_L2A",
+    "MH_YAVATMAL": "S2A_43QHC_20250616_1_L2A",
+    "MP_INDORE": "S2B_43QFE_20250920_0_L2A",
+    "MP_UJJAIN": "S2B_43QEF_20250103_0_L2A",
+    "MP_VIDISHA": "S2C_43QGG_20250614_0_L2A",
+    "UP_LUCKNOW": "S2C_44RNQ_20250611_0_L2A",
+    "UP_BAREILLY": "S2A_44RLS_20250105_0_L2A",
+    "UP_JHANSI": "S2C_43RHJ_20250614_0_L2A",
+    "PB_LUDHIANA": "S2C_43REQ_20250617_0_L2A",
+    "PB_BATHINDA": "S2C_43REP_20250620_0_L2A",
+    "GJ_RAJKOT": "S2A_42QXK_20250104_0_L2A",
+    "RJ_KOTA": "S2C_43REJ_20250617_0_L2A",
+    "TN_THANJAVUR": "S2A_44PKT_20251021_0_L2A",
+    "AP_GUNTUR": "S2A_44PMC_20250928_0_L2A"
+  },
+  "monsoon_cloud_cover_pct_jul_aug": 78.01,
+  "dry_season_cloud_cover_pct_jan_feb": 29.43
+}

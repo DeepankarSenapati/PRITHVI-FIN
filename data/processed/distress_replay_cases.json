@@ -1,0 +1,4182 @@
+[
+  {
+    "loan_id": "MMFSL-009433",
+    "cleanroom_token": "CRTK_b9a9f25929ac04d203d7",
+    "district_id": "UP_JHANSI",
+    "district_name": "Jhansi",
+    "state": "Uttar Pradesh",
+    "agro_zone": "Bundelkhand Semi-Arid",
+    "lat": 25.4484,
+    "lon": 78.5685,
+    "asset_type": "Tractor_45HP",
+    "loan_amount_inr": 383000,
+    "is_thin_file": false,
+    "bureau_score": 732,
+    "obs_month": "2025-04",
+    "actual_default_90dpd": true,
+    "lead_days_before_default": 105,
+    "declared_land_ha": 2.26,
+    "gps_work_hull_ha": 1.84,
+    "gps_work_hull_polygon": [
+      [
+        25.52808,
+        78.61908
+      ],
+      [
+        25.5284,
+        78.61912
+      ],
+      [
+        25.52868,
+        78.61848
+      ],
+      [
+        25.52745,
+        78.6182
+      ],
+      [
+        25.52766,
+        78.61912
+      ],
+      [
+        25.52777,
+        78.61931
+      ],
+      [
+        25.52808,
+        78.61908
+      ]
+    ],
+    "s2_sample_granule": "SAR_FALLBACK",
+    "recommended_action": "Trigger 60-Day Harvest Moratorium + Krish-e Agronomy Visit + DiGiSENSE Service Check",
+    "timeline": [
+      {
+        "month": "2024-08",
+        "relative_month": -8,
+        "rain_mm": 449.8,
+        "rain_anomaly_pct": 5.0,
+        "soil_moisture_root": 0.41,
+        "s2_veg_pct": 9.8,
+        "s2_cloud_cover": 91.0,
+        "all_weather_orbital_index": 76.7,
+        "tractor_hrs_wk": 34.7,
+        "prithvi_pd": 0.084,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-09",
+        "relative_month": -7,
+        "rain_mm": 328.9,
+        "rain_anomaly_pct": 22.2,
+        "soil_moisture_root": 0.394,
+        "s2_veg_pct": 45.8,
+        "s2_cloud_cover": 77.6,
+        "all_weather_orbital_index": 75.4,
+        "tractor_hrs_wk": 31.3,
+        "prithvi_pd": 0.087,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-10",
+        "relative_month": -6,
+        "rain_mm": 5.5,
+        "rain_anomaly_pct": 39.1,
+        "soil_moisture_root": 0.292,
+        "s2_veg_pct": 65.7,
+        "s2_cloud_cover": 23.9,
+        "all_weather_orbital_index": 63.0,
+        "tractor_hrs_wk": 33.7,
+        "prithvi_pd": 0.069,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-11",
+        "relative_month": -5,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": 28.8,
+        "soil_moisture_root": 0.291,
+        "s2_veg_pct": 10.5,
+        "s2_cloud_cover": 0.1,
+        "all_weather_orbital_index": 10.5,
+        "tractor_hrs_wk": 28.5,
+        "prithvi_pd": 0.09,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-12",
+        "relative_month": -4,
+        "rain_mm": 13.0,
+        "rain_anomaly_pct": -67.0,
+        "soil_moisture_root": 0.282,
+        "s2_veg_pct": 11.6,
+        "s2_cloud_cover": 20.4,
+        "all_weather_orbital_index": 19.9,
+        "tractor_hrs_wk": 30.9,
+        "prithvi_pd": 0.098,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-01",
+        "relative_month": -3,
+        "rain_mm": 8.9,
+        "rain_anomaly_pct": -37.7,
+        "soil_moisture_root": 0.307,
+        "s2_veg_pct": 9.8,
+        "s2_cloud_cover": 29.3,
+        "all_weather_orbital_index": 24.2,
+        "tractor_hrs_wk": 29.6,
+        "prithvi_pd": 0.109,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-02",
+        "relative_month": -2,
+        "rain_mm": 0.7,
+        "rain_anomaly_pct": -42.5,
+        "soil_moisture_root": 0.174,
+        "s2_veg_pct": 8.0,
+        "s2_cloud_cover": 38.1,
+        "all_weather_orbital_index": 13.0,
+        "tractor_hrs_wk": 24.1,
+        "prithvi_pd": 0.315,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-03",
+        "relative_month": -1,
+        "rain_mm": 0.8,
+        "rain_anomaly_pct": -76.4,
+        "soil_moisture_root": 0.144,
+        "s2_veg_pct": 6.2,
+        "s2_cloud_cover": 47.0,
+        "all_weather_orbital_index": 9.2,
+        "tractor_hrs_wk": 15.7,
+        "prithvi_pd": 0.573,
+        "emi_status": "Paid On-Time (Watch)"
+      },
+      {
+        "month": "2025-04",
+        "relative_month": 0,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -91.9,
+        "soil_moisture_root": 0.137,
+        "s2_veg_pct": 4.4,
+        "s2_cloud_cover": 55.9,
+        "all_weather_orbital_index": 7.9,
+        "tractor_hrs_wk": 10.8,
+        "prithvi_pd": 0.816,
+        "emi_status": "Paid On-Time (PRITHVI Alert!)"
+      },
+      {
+        "month": "2025-05",
+        "relative_month": 1,
+        "rain_mm": 10.0,
+        "rain_anomaly_pct": -61.3,
+        "soil_moisture_root": 0.122,
+        "s2_veg_pct": 2.6,
+        "s2_cloud_cover": 64.8,
+        "all_weather_orbital_index": 5.0,
+        "tractor_hrs_wk": 8.9,
+        "prithvi_pd": 0.856,
+        "emi_status": "30+ DPD (First Bounce)"
+      },
+      {
+        "month": "2025-06",
+        "relative_month": 2,
+        "rain_mm": 172.9,
+        "rain_anomaly_pct": 10.4,
+        "soil_moisture_root": 0.209,
+        "s2_veg_pct": 0.8,
+        "s2_cloud_cover": 73.6,
+        "all_weather_orbital_index": 23.1,
+        "tractor_hrs_wk": 9.2,
+        "prithvi_pd": 0.963,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      },
+      {
+        "month": "2025-07",
+        "relative_month": 3,
+        "rain_mm": 522.7,
+        "rain_anomaly_pct": 36.4,
+        "soil_moisture_root": 0.393,
+        "s2_veg_pct": 4.9,
+        "s2_cloud_cover": 88.7,
+        "all_weather_orbital_index": 72.0,
+        "tractor_hrs_wk": 7.6,
+        "prithvi_pd": 0.94,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      }
+    ]
+  },
+  {
+    "loan_id": "MMFSL-007290",
+    "cleanroom_token": "CRTK_78bc6acb06a10b5da6f1",
+    "district_id": "MH_YAVATMAL",
+    "district_name": "Yavatmal",
+    "state": "Maharashtra",
+    "agro_zone": "Vidarbha Rainfed",
+    "lat": 20.3888,
+    "lon": 78.1204,
+    "asset_type": "Tractor_45HP",
+    "loan_amount_inr": 439000,
+    "is_thin_file": false,
+    "bureau_score": 643,
+    "obs_month": "2025-03",
+    "actual_default_90dpd": true,
+    "lead_days_before_default": 105,
+    "declared_land_ha": 2.98,
+    "gps_work_hull_ha": 3.27,
+    "gps_work_hull_polygon": [
+      [
+        20.31408,
+        78.06844
+      ],
+      [
+        20.31458,
+        78.06806
+      ],
+      [
+        20.31448,
+        78.06716
+      ],
+      [
+        20.3127,
+        78.06762
+      ],
+      [
+        20.31283,
+        78.06825
+      ],
+      [
+        20.31272,
+        78.06849
+      ],
+      [
+        20.31408,
+        78.06844
+      ]
+    ],
+    "s2_sample_granule": "SAR_FALLBACK",
+    "recommended_action": "Trigger 60-Day Harvest Moratorium + Krish-e Agronomy Visit + DiGiSENSE Service Check",
+    "timeline": [
+      {
+        "month": "2024-07",
+        "relative_month": -8,
+        "rain_mm": 500.8,
+        "rain_anomaly_pct": 5.2,
+        "soil_moisture_root": 0.383,
+        "s2_veg_pct": 0.0,
+        "s2_cloud_cover": 99.5,
+        "all_weather_orbital_index": 68.8,
+        "tractor_hrs_wk": 32.5,
+        "prithvi_pd": 0.058,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-08",
+        "relative_month": -7,
+        "rain_mm": 259.8,
+        "rain_anomaly_pct": 9.8,
+        "soil_moisture_root": 0.402,
+        "s2_veg_pct": 53.0,
+        "s2_cloud_cover": 80.2,
+        "all_weather_orbital_index": 79.7,
+        "tractor_hrs_wk": 34.6,
+        "prithvi_pd": 0.069,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-09",
+        "relative_month": -6,
+        "rain_mm": 236.2,
+        "rain_anomaly_pct": 1.1,
+        "soil_moisture_root": 0.38,
+        "s2_veg_pct": 10.7,
+        "s2_cloud_cover": 84.8,
+        "all_weather_orbital_index": 69.4,
+        "tractor_hrs_wk": 36.0,
+        "prithvi_pd": 0.099,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-10",
+        "relative_month": -5,
+        "rain_mm": 60.6,
+        "rain_anomaly_pct": -1.3,
+        "soil_moisture_root": 0.273,
+        "s2_veg_pct": 76.6,
+        "s2_cloud_cover": 27.4,
+        "all_weather_orbital_index": 69.1,
+        "tractor_hrs_wk": 29.0,
+        "prithvi_pd": 0.069,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-11",
+        "relative_month": -4,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -10.2,
+        "soil_moisture_root": 0.22,
+        "s2_veg_pct": 50.3,
+        "s2_cloud_cover": 11.5,
+        "all_weather_orbital_index": 48.5,
+        "tractor_hrs_wk": 31.6,
+        "prithvi_pd": 0.071,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-12",
+        "relative_month": -3,
+        "rain_mm": 7.1,
+        "rain_anomaly_pct": -21.1,
+        "soil_moisture_root": 0.237,
+        "s2_veg_pct": 32.8,
+        "s2_cloud_cover": 13.9,
+        "all_weather_orbital_index": 33.7,
+        "tractor_hrs_wk": 30.9,
+        "prithvi_pd": 0.081,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-01",
+        "relative_month": -2,
+        "rain_mm": 1.0,
+        "rain_anomaly_pct": -70.6,
+        "soil_moisture_root": 0.22,
+        "s2_veg_pct": 27.5,
+        "s2_cloud_cover": 27.6,
+        "all_weather_orbital_index": 29.4,
+        "tractor_hrs_wk": 21.2,
+        "prithvi_pd": 0.276,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-02",
+        "relative_month": -1,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -56.6,
+        "soil_moisture_root": 0.183,
+        "s2_veg_pct": 22.2,
+        "s2_cloud_cover": 41.2,
+        "all_weather_orbital_index": 22.9,
+        "tractor_hrs_wk": 15.4,
+        "prithvi_pd": 0.549,
+        "emi_status": "Paid On-Time (Watch)"
+      },
+      {
+        "month": "2025-03",
+        "relative_month": 0,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -95.0,
+        "soil_moisture_root": 0.164,
+        "s2_veg_pct": 16.9,
+        "s2_cloud_cover": 54.8,
+        "all_weather_orbital_index": 17.6,
+        "tractor_hrs_wk": 8.1,
+        "prithvi_pd": 0.688,
+        "emi_status": "Paid On-Time (PRITHVI Alert!)"
+      },
+      {
+        "month": "2025-04",
+        "relative_month": 1,
+        "rain_mm": 17.7,
+        "rain_anomaly_pct": -69.5,
+        "soil_moisture_root": 0.215,
+        "s2_veg_pct": 11.6,
+        "s2_cloud_cover": 68.4,
+        "all_weather_orbital_index": 26.0,
+        "tractor_hrs_wk": 9.7,
+        "prithvi_pd": 0.85,
+        "emi_status": "30+ DPD (First Bounce)"
+      },
+      {
+        "month": "2025-05",
+        "relative_month": 2,
+        "rain_mm": 184.6,
+        "rain_anomaly_pct": 92.4,
+        "soil_moisture_root": 0.264,
+        "s2_veg_pct": 6.3,
+        "s2_cloud_cover": 82.0,
+        "all_weather_orbital_index": 39.6,
+        "tractor_hrs_wk": 9.0,
+        "prithvi_pd": 0.931,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      },
+      {
+        "month": "2025-06",
+        "relative_month": 3,
+        "rain_mm": 160.2,
+        "rain_anomaly_pct": 38.1,
+        "soil_moisture_root": 0.329,
+        "s2_veg_pct": 0.9,
+        "s2_cloud_cover": 95.7,
+        "all_weather_orbital_index": 55.7,
+        "tractor_hrs_wk": 6.9,
+        "prithvi_pd": 0.893,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      }
+    ]
+  },
+  {
+    "loan_id": "MMFSL-004084",
+    "cleanroom_token": "CRTK_4b7c7881002574b4ac5c",
+    "district_id": "MP_UJJAIN",
+    "district_name": "Ujjain",
+    "state": "Madhya Pradesh",
+    "agro_zone": "Malwa Plateau",
+    "lat": 23.1765,
+    "lon": 75.7885,
+    "asset_type": "Tractor_45HP",
+    "loan_amount_inr": 561000,
+    "is_thin_file": true,
+    "bureau_score": 683,
+    "obs_month": "2025-02",
+    "actual_default_90dpd": true,
+    "lead_days_before_default": 105,
+    "declared_land_ha": 2.38,
+    "gps_work_hull_ha": 2.39,
+    "gps_work_hull_polygon": [
+      [
+        23.1468,
+        75.85952
+      ],
+      [
+        23.14714,
+        75.85912
+      ],
+      [
+        23.14608,
+        75.85801
+      ],
+      [
+        23.14585,
+        75.85936
+      ],
+      [
+        23.14623,
+        75.85966
+      ],
+      [
+        23.14643,
+        75.85937
+      ],
+      [
+        23.1468,
+        75.85952
+      ]
+    ],
+    "s2_sample_granule": "S2B_43QEF_20250202_0_L2A",
+    "recommended_action": "Trigger 60-Day Harvest Moratorium + Krish-e Agronomy Visit + DiGiSENSE Service Check",
+    "timeline": [
+      {
+        "month": "2024-06",
+        "relative_month": -8,
+        "rain_mm": 116.1,
+        "rain_anomaly_pct": -20.4,
+        "soil_moisture_root": 0.302,
+        "s2_veg_pct": 0.6,
+        "s2_cloud_cover": 60.5,
+        "all_weather_orbital_index": 35.1,
+        "tractor_hrs_wk": 31.3,
+        "prithvi_pd": 0.121,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-07",
+        "relative_month": -7,
+        "rain_mm": 356.8,
+        "rain_anomaly_pct": -1.5,
+        "soil_moisture_root": 0.479,
+        "s2_veg_pct": 0.2,
+        "s2_cloud_cover": 97.0,
+        "all_weather_orbital_index": 85.0,
+        "tractor_hrs_wk": 31.3,
+        "prithvi_pd": 0.078,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-08",
+        "relative_month": -6,
+        "rain_mm": 361.9,
+        "rain_anomaly_pct": 8.5,
+        "soil_moisture_root": 0.478,
+        "s2_veg_pct": 6.4,
+        "s2_cloud_cover": 93.7,
+        "all_weather_orbital_index": 86.0,
+        "tractor_hrs_wk": 31.0,
+        "prithvi_pd": 0.086,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-09",
+        "relative_month": -5,
+        "rain_mm": 223.8,
+        "rain_anomaly_pct": 11.7,
+        "soil_moisture_root": 0.463,
+        "s2_veg_pct": 18.4,
+        "s2_cloud_cover": 60.7,
+        "all_weather_orbital_index": 68.0,
+        "tractor_hrs_wk": 29.2,
+        "prithvi_pd": 0.079,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-10",
+        "relative_month": -4,
+        "rain_mm": 23.5,
+        "rain_anomaly_pct": 13.4,
+        "soil_moisture_root": 0.362,
+        "s2_veg_pct": 15.7,
+        "s2_cloud_cover": 34.5,
+        "all_weather_orbital_index": 36.1,
+        "tractor_hrs_wk": 38.1,
+        "prithvi_pd": 0.06,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-11",
+        "relative_month": -3,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -1.7,
+        "soil_moisture_root": 0.294,
+        "s2_veg_pct": 9.4,
+        "s2_cloud_cover": 0.0,
+        "all_weather_orbital_index": 9.4,
+        "tractor_hrs_wk": 27.4,
+        "prithvi_pd": 0.087,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-12",
+        "relative_month": -2,
+        "rain_mm": 5.8,
+        "rain_anomaly_pct": -37.9,
+        "soil_moisture_root": 0.279,
+        "s2_veg_pct": 56.0,
+        "s2_cloud_cover": 20.4,
+        "all_weather_orbital_index": 55.0,
+        "tractor_hrs_wk": 20.0,
+        "prithvi_pd": 0.244,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-01",
+        "relative_month": -1,
+        "rain_mm": 5.8,
+        "rain_anomaly_pct": -61.9,
+        "soil_moisture_root": 0.268,
+        "s2_veg_pct": 77.2,
+        "s2_cloud_cover": 10.8,
+        "all_weather_orbital_index": 74.1,
+        "tractor_hrs_wk": 14.9,
+        "prithvi_pd": 0.608,
+        "emi_status": "Paid On-Time (Watch)"
+      },
+      {
+        "month": "2025-02",
+        "relative_month": 0,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -42.0,
+        "soil_moisture_root": 0.268,
+        "s2_veg_pct": 71.4,
+        "s2_cloud_cover": 16.1,
+        "all_weather_orbital_index": 67.6,
+        "tractor_hrs_wk": 11.2,
+        "prithvi_pd": 0.717,
+        "emi_status": "Paid On-Time (PRITHVI Alert!)"
+      },
+      {
+        "month": "2025-03",
+        "relative_month": 1,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -68.5,
+        "soil_moisture_root": 0.267,
+        "s2_veg_pct": 15.7,
+        "s2_cloud_cover": 4.0,
+        "all_weather_orbital_index": 17.0,
+        "tractor_hrs_wk": 8.1,
+        "prithvi_pd": 0.794,
+        "emi_status": "30+ DPD (First Bounce)"
+      },
+      {
+        "month": "2025-04",
+        "relative_month": 2,
+        "rain_mm": 0.3,
+        "rain_anomaly_pct": -60.5,
+        "soil_moisture_root": 0.265,
+        "s2_veg_pct": 2.0,
+        "s2_cloud_cover": 0.6,
+        "all_weather_orbital_index": 2.2,
+        "tractor_hrs_wk": 8.6,
+        "prithvi_pd": 0.935,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      },
+      {
+        "month": "2025-05",
+        "relative_month": 3,
+        "rain_mm": 31.7,
+        "rain_anomaly_pct": 61.0,
+        "soil_moisture_root": 0.265,
+        "s2_veg_pct": 1.9,
+        "s2_cloud_cover": 44.4,
+        "all_weather_orbital_index": 22.0,
+        "tractor_hrs_wk": 10.8,
+        "prithvi_pd": 0.898,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      }
+    ]
+  },
+  {
+    "loan_id": "MMFSL-007837",
+    "cleanroom_token": "CRTK_df7b5e0da9c452a3d6d9",
+    "district_id": "MP_INDORE",
+    "district_name": "Indore",
+    "state": "Madhya Pradesh",
+    "agro_zone": "Malwa Plateau",
+    "lat": 22.7196,
+    "lon": 75.8577,
+    "asset_type": "Tractor_55HP",
+    "loan_amount_inr": 324000,
+    "is_thin_file": true,
+    "bureau_score": -1,
+    "obs_month": "2025-04",
+    "actual_default_90dpd": true,
+    "lead_days_before_default": 105,
+    "declared_land_ha": 2.81,
+    "gps_work_hull_ha": 2.18,
+    "gps_work_hull_polygon": [
+      [
+        22.67358,
+        75.86973
+      ],
+      [
+        22.67391,
+        75.86937
+      ],
+      [
+        22.67413,
+        75.86825
+      ],
+      [
+        22.67388,
+        75.86843
+      ],
+      [
+        22.67347,
+        75.86835
+      ],
+      [
+        22.67283,
+        75.86936
+      ],
+      [
+        22.67358,
+        75.86973
+      ]
+    ],
+    "s2_sample_granule": "SAR_FALLBACK",
+    "recommended_action": "Trigger 60-Day Harvest Moratorium + Krish-e Agronomy Visit + DiGiSENSE Service Check",
+    "timeline": [
+      {
+        "month": "2024-08",
+        "relative_month": -8,
+        "rain_mm": 313.4,
+        "rain_anomaly_pct": 6.0,
+        "soil_moisture_root": 0.479,
+        "s2_veg_pct": 23.6,
+        "s2_cloud_cover": 57.9,
+        "all_weather_orbital_index": 67.9,
+        "tractor_hrs_wk": 33.1,
+        "prithvi_pd": 0.087,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-09",
+        "relative_month": -7,
+        "rain_mm": 230.5,
+        "rain_anomaly_pct": -4.6,
+        "soil_moisture_root": 0.457,
+        "s2_veg_pct": 19.5,
+        "s2_cloud_cover": 62.3,
+        "all_weather_orbital_index": 69.7,
+        "tractor_hrs_wk": 34.0,
+        "prithvi_pd": 0.069,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-10",
+        "relative_month": -6,
+        "rain_mm": 25.2,
+        "rain_anomaly_pct": -2.1,
+        "soil_moisture_root": 0.362,
+        "s2_veg_pct": 35.6,
+        "s2_cloud_cover": 35.6,
+        "all_weather_orbital_index": 49.6,
+        "tractor_hrs_wk": 31.2,
+        "prithvi_pd": 0.066,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-11",
+        "relative_month": -5,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -20.4,
+        "soil_moisture_root": 0.281,
+        "s2_veg_pct": 18.2,
+        "s2_cloud_cover": 0.0,
+        "all_weather_orbital_index": 18.2,
+        "tractor_hrs_wk": 33.5,
+        "prithvi_pd": 0.103,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-12",
+        "relative_month": -4,
+        "rain_mm": 9.8,
+        "rain_anomaly_pct": -37.1,
+        "soil_moisture_root": 0.278,
+        "s2_veg_pct": 43.5,
+        "s2_cloud_cover": 20.8,
+        "all_weather_orbital_index": 45.0,
+        "tractor_hrs_wk": 34.3,
+        "prithvi_pd": 0.086,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-01",
+        "relative_month": -3,
+        "rain_mm": 1.6,
+        "rain_anomaly_pct": -68.8,
+        "soil_moisture_root": 0.278,
+        "s2_veg_pct": 40.3,
+        "s2_cloud_cover": 26.8,
+        "all_weather_orbital_index": 43.1,
+        "tractor_hrs_wk": 33.2,
+        "prithvi_pd": 0.126,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-02",
+        "relative_month": -2,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -57.5,
+        "soil_moisture_root": 0.277,
+        "s2_veg_pct": 37.0,
+        "s2_cloud_cover": 32.8,
+        "all_weather_orbital_index": 41.5,
+        "tractor_hrs_wk": 22.1,
+        "prithvi_pd": 0.304,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-03",
+        "relative_month": -1,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -93.2,
+        "soil_moisture_root": 0.275,
+        "s2_veg_pct": 33.8,
+        "s2_cloud_cover": 38.8,
+        "all_weather_orbital_index": 40.1,
+        "tractor_hrs_wk": 16.4,
+        "prithvi_pd": 0.527,
+        "emi_status": "Paid On-Time (Watch)"
+      },
+      {
+        "month": "2025-04",
+        "relative_month": 0,
+        "rain_mm": 0.8,
+        "rain_anomaly_pct": -57.2,
+        "soil_moisture_root": 0.273,
+        "s2_veg_pct": 30.6,
+        "s2_cloud_cover": 44.8,
+        "all_weather_orbital_index": 39.0,
+        "tractor_hrs_wk": 11.0,
+        "prithvi_pd": 0.743,
+        "emi_status": "Paid On-Time (PRITHVI Alert!)"
+      },
+      {
+        "month": "2025-05",
+        "relative_month": 1,
+        "rain_mm": 37.1,
+        "rain_anomaly_pct": 93.1,
+        "soil_moisture_root": 0.27,
+        "s2_veg_pct": 27.4,
+        "s2_cloud_cover": 50.8,
+        "all_weather_orbital_index": 38.1,
+        "tractor_hrs_wk": 6.2,
+        "prithvi_pd": 0.806,
+        "emi_status": "30+ DPD (First Bounce)"
+      },
+      {
+        "month": "2025-06",
+        "relative_month": 2,
+        "rain_mm": 145.3,
+        "rain_anomaly_pct": 11.1,
+        "soil_moisture_root": 0.32,
+        "s2_veg_pct": 24.1,
+        "s2_cloud_cover": 56.8,
+        "all_weather_orbital_index": 46.1,
+        "tractor_hrs_wk": 10.5,
+        "prithvi_pd": 0.903,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      },
+      {
+        "month": "2025-07",
+        "relative_month": 3,
+        "rain_mm": 213.4,
+        "rain_anomaly_pct": -18.1,
+        "soil_moisture_root": 0.385,
+        "s2_veg_pct": 20.9,
+        "s2_cloud_cover": 62.8,
+        "all_weather_orbital_index": 58.9,
+        "tractor_hrs_wk": 11.2,
+        "prithvi_pd": 0.896,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      }
+    ]
+  },
+  {
+    "loan_id": "MMFSL-000727",
+    "cleanroom_token": "CRTK_911951e189cf88ee60c7",
+    "district_id": "MP_INDORE",
+    "district_name": "Indore",
+    "state": "Madhya Pradesh",
+    "agro_zone": "Malwa Plateau",
+    "lat": 22.7196,
+    "lon": 75.8577,
+    "asset_type": "EV_3W_Treo",
+    "loan_amount_inr": 191000,
+    "is_thin_file": true,
+    "bureau_score": 677,
+    "obs_month": "2025-01",
+    "actual_default_90dpd": true,
+    "lead_days_before_default": 105,
+    "declared_land_ha": 2.4,
+    "gps_work_hull_ha": 2.64,
+    "gps_work_hull_polygon": [
+      [
+        22.72077,
+        75.91172
+      ],
+      [
+        22.71959,
+        75.91192
+      ],
+      [
+        22.71945,
+        75.91223
+      ],
+      [
+        22.71987,
+        75.91314
+      ],
+      [
+        22.72007,
+        75.91315
+      ],
+      [
+        22.72008,
+        75.91318
+      ],
+      [
+        22.72077,
+        75.91172
+      ]
+    ],
+    "s2_sample_granule": "SAR_FALLBACK",
+    "recommended_action": "Trigger 60-Day Harvest Moratorium + Krish-e Agronomy Visit + DiGiSENSE Service Check",
+    "timeline": [
+      {
+        "month": "2024-05",
+        "relative_month": -8,
+        "rain_mm": 1.7,
+        "rain_anomaly_pct": -34.3,
+        "soil_moisture_root": 0.277,
+        "s2_veg_pct": 36.0,
+        "s2_cloud_cover": 44.7,
+        "all_weather_orbital_index": 42.5,
+        "tractor_hrs_wk": 38.1,
+        "prithvi_pd": 0.04,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-06",
+        "relative_month": -7,
+        "rain_mm": 191.4,
+        "rain_anomaly_pct": 23.8,
+        "soil_moisture_root": 0.33,
+        "s2_veg_pct": 31.9,
+        "s2_cloud_cover": 49.1,
+        "all_weather_orbital_index": 48.5,
+        "tractor_hrs_wk": 31.4,
+        "prithvi_pd": 0.075,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-07",
+        "relative_month": -6,
+        "rain_mm": 283.7,
+        "rain_anomaly_pct": -1.4,
+        "soil_moisture_root": 0.493,
+        "s2_veg_pct": 27.7,
+        "s2_cloud_cover": 53.5,
+        "all_weather_orbital_index": 66.4,
+        "tractor_hrs_wk": 35.6,
+        "prithvi_pd": 0.058,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-08",
+        "relative_month": -5,
+        "rain_mm": 313.4,
+        "rain_anomaly_pct": 6.0,
+        "soil_moisture_root": 0.479,
+        "s2_veg_pct": 23.6,
+        "s2_cloud_cover": 57.9,
+        "all_weather_orbital_index": 67.9,
+        "tractor_hrs_wk": 32.6,
+        "prithvi_pd": 0.085,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-09",
+        "relative_month": -4,
+        "rain_mm": 230.5,
+        "rain_anomaly_pct": -4.6,
+        "soil_moisture_root": 0.457,
+        "s2_veg_pct": 19.5,
+        "s2_cloud_cover": 62.3,
+        "all_weather_orbital_index": 69.7,
+        "tractor_hrs_wk": 30.6,
+        "prithvi_pd": 0.072,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-10",
+        "relative_month": -3,
+        "rain_mm": 25.2,
+        "rain_anomaly_pct": -2.1,
+        "soil_moisture_root": 0.362,
+        "s2_veg_pct": 35.6,
+        "s2_cloud_cover": 35.6,
+        "all_weather_orbital_index": 49.6,
+        "tractor_hrs_wk": 30.7,
+        "prithvi_pd": 0.058,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-11",
+        "relative_month": -2,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -20.4,
+        "soil_moisture_root": 0.281,
+        "s2_veg_pct": 18.2,
+        "s2_cloud_cover": 0.0,
+        "all_weather_orbital_index": 18.2,
+        "tractor_hrs_wk": 23.2,
+        "prithvi_pd": 0.206,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-12",
+        "relative_month": -1,
+        "rain_mm": 9.8,
+        "rain_anomaly_pct": -37.1,
+        "soil_moisture_root": 0.278,
+        "s2_veg_pct": 43.5,
+        "s2_cloud_cover": 20.8,
+        "all_weather_orbital_index": 45.0,
+        "tractor_hrs_wk": 15.1,
+        "prithvi_pd": 0.607,
+        "emi_status": "Paid On-Time (Watch)"
+      },
+      {
+        "month": "2025-01",
+        "relative_month": 0,
+        "rain_mm": 1.6,
+        "rain_anomaly_pct": -68.8,
+        "soil_moisture_root": 0.278,
+        "s2_veg_pct": 40.3,
+        "s2_cloud_cover": 26.8,
+        "all_weather_orbital_index": 43.1,
+        "tractor_hrs_wk": 14.1,
+        "prithvi_pd": 0.729,
+        "emi_status": "Paid On-Time (PRITHVI Alert!)"
+      },
+      {
+        "month": "2025-02",
+        "relative_month": 1,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -57.5,
+        "soil_moisture_root": 0.277,
+        "s2_veg_pct": 37.0,
+        "s2_cloud_cover": 32.8,
+        "all_weather_orbital_index": 41.5,
+        "tractor_hrs_wk": 9.7,
+        "prithvi_pd": 0.89,
+        "emi_status": "30+ DPD (First Bounce)"
+      },
+      {
+        "month": "2025-03",
+        "relative_month": 2,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -93.2,
+        "soil_moisture_root": 0.275,
+        "s2_veg_pct": 33.8,
+        "s2_cloud_cover": 38.8,
+        "all_weather_orbital_index": 40.1,
+        "tractor_hrs_wk": 10.0,
+        "prithvi_pd": 0.921,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      },
+      {
+        "month": "2025-04",
+        "relative_month": 3,
+        "rain_mm": 0.8,
+        "rain_anomaly_pct": -57.2,
+        "soil_moisture_root": 0.273,
+        "s2_veg_pct": 30.6,
+        "s2_cloud_cover": 44.8,
+        "all_weather_orbital_index": 39.0,
+        "tractor_hrs_wk": 7.3,
+        "prithvi_pd": 0.967,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      }
+    ]
+  },
+  {
+    "loan_id": "MMFSL-000344",
+    "cleanroom_token": "CRTK_08d6efd2c434fd23b88c",
+    "district_id": "UP_JHANSI",
+    "district_name": "Jhansi",
+    "state": "Uttar Pradesh",
+    "agro_zone": "Bundelkhand Semi-Arid",
+    "lat": 25.4484,
+    "lon": 78.5685,
+    "asset_type": "Tractor_45HP",
+    "loan_amount_inr": 628000,
+    "is_thin_file": false,
+    "bureau_score": 763,
+    "obs_month": "2025-03",
+    "actual_default_90dpd": true,
+    "lead_days_before_default": 105,
+    "declared_land_ha": 3.45,
+    "gps_work_hull_ha": 3.2,
+    "gps_work_hull_polygon": [
+      [
+        25.41389,
+        78.52192
+      ],
+      [
+        25.41403,
+        78.52139
+      ],
+      [
+        25.41381,
+        78.52033
+      ],
+      [
+        25.4125,
+        78.52174
+      ],
+      [
+        25.41254,
+        78.52183
+      ],
+      [
+        25.41278,
+        78.52191
+      ],
+      [
+        25.41389,
+        78.52192
+      ]
+    ],
+    "s2_sample_granule": "SAR_FALLBACK",
+    "recommended_action": "Trigger 60-Day Harvest Moratorium + Krish-e Agronomy Visit + DiGiSENSE Service Check",
+    "timeline": [
+      {
+        "month": "2024-07",
+        "relative_month": -8,
+        "rain_mm": 284.2,
+        "rain_anomaly_pct": -22.0,
+        "soil_moisture_root": 0.342,
+        "s2_veg_pct": 31.6,
+        "s2_cloud_cover": 58.0,
+        "all_weather_orbital_index": 53.4,
+        "tractor_hrs_wk": 35.6,
+        "prithvi_pd": 0.079,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-08",
+        "relative_month": -7,
+        "rain_mm": 449.8,
+        "rain_anomaly_pct": 5.0,
+        "soil_moisture_root": 0.41,
+        "s2_veg_pct": 9.8,
+        "s2_cloud_cover": 91.0,
+        "all_weather_orbital_index": 76.7,
+        "tractor_hrs_wk": 31.7,
+        "prithvi_pd": 0.095,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-09",
+        "relative_month": -6,
+        "rain_mm": 328.9,
+        "rain_anomaly_pct": 22.2,
+        "soil_moisture_root": 0.394,
+        "s2_veg_pct": 45.8,
+        "s2_cloud_cover": 77.6,
+        "all_weather_orbital_index": 75.4,
+        "tractor_hrs_wk": 30.6,
+        "prithvi_pd": 0.079,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-10",
+        "relative_month": -5,
+        "rain_mm": 5.5,
+        "rain_anomaly_pct": 39.1,
+        "soil_moisture_root": 0.292,
+        "s2_veg_pct": 65.7,
+        "s2_cloud_cover": 23.9,
+        "all_weather_orbital_index": 63.0,
+        "tractor_hrs_wk": 32.9,
+        "prithvi_pd": 0.054,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-11",
+        "relative_month": -4,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": 28.8,
+        "soil_moisture_root": 0.291,
+        "s2_veg_pct": 10.5,
+        "s2_cloud_cover": 0.1,
+        "all_weather_orbital_index": 10.5,
+        "tractor_hrs_wk": 33.7,
+        "prithvi_pd": 0.123,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-12",
+        "relative_month": -3,
+        "rain_mm": 13.0,
+        "rain_anomaly_pct": -67.0,
+        "soil_moisture_root": 0.282,
+        "s2_veg_pct": 11.6,
+        "s2_cloud_cover": 20.4,
+        "all_weather_orbital_index": 19.9,
+        "tractor_hrs_wk": 33.5,
+        "prithvi_pd": 0.081,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-01",
+        "relative_month": -2,
+        "rain_mm": 8.9,
+        "rain_anomaly_pct": -37.7,
+        "soil_moisture_root": 0.307,
+        "s2_veg_pct": 9.8,
+        "s2_cloud_cover": 29.3,
+        "all_weather_orbital_index": 24.2,
+        "tractor_hrs_wk": 23.2,
+        "prithvi_pd": 0.294,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-02",
+        "relative_month": -1,
+        "rain_mm": 0.7,
+        "rain_anomaly_pct": -42.5,
+        "soil_moisture_root": 0.174,
+        "s2_veg_pct": 8.0,
+        "s2_cloud_cover": 38.1,
+        "all_weather_orbital_index": 13.0,
+        "tractor_hrs_wk": 17.2,
+        "prithvi_pd": 0.623,
+        "emi_status": "Paid On-Time (Watch)"
+      },
+      {
+        "month": "2025-03",
+        "relative_month": 0,
+        "rain_mm": 0.8,
+        "rain_anomaly_pct": -76.4,
+        "soil_moisture_root": 0.144,
+        "s2_veg_pct": 6.2,
+        "s2_cloud_cover": 47.0,
+        "all_weather_orbital_index": 9.2,
+        "tractor_hrs_wk": 11.9,
+        "prithvi_pd": 0.762,
+        "emi_status": "Paid On-Time (PRITHVI Alert!)"
+      },
+      {
+        "month": "2025-04",
+        "relative_month": 1,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -91.9,
+        "soil_moisture_root": 0.137,
+        "s2_veg_pct": 4.4,
+        "s2_cloud_cover": 55.9,
+        "all_weather_orbital_index": 7.9,
+        "tractor_hrs_wk": 11.1,
+        "prithvi_pd": 0.834,
+        "emi_status": "30+ DPD (First Bounce)"
+      },
+      {
+        "month": "2025-05",
+        "relative_month": 2,
+        "rain_mm": 10.0,
+        "rain_anomaly_pct": -61.3,
+        "soil_moisture_root": 0.122,
+        "s2_veg_pct": 2.6,
+        "s2_cloud_cover": 64.8,
+        "all_weather_orbital_index": 5.0,
+        "tractor_hrs_wk": 7.5,
+        "prithvi_pd": 0.904,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      },
+      {
+        "month": "2025-06",
+        "relative_month": 3,
+        "rain_mm": 172.9,
+        "rain_anomaly_pct": 10.4,
+        "soil_moisture_root": 0.209,
+        "s2_veg_pct": 0.8,
+        "s2_cloud_cover": 73.6,
+        "all_weather_orbital_index": 23.1,
+        "tractor_hrs_wk": 9.0,
+        "prithvi_pd": 0.93,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      }
+    ]
+  },
+  {
+    "loan_id": "MMFSL-009198",
+    "cleanroom_token": "CRTK_74022c43bcb3c09127e9",
+    "district_id": "MP_INDORE",
+    "district_name": "Indore",
+    "state": "Madhya Pradesh",
+    "agro_zone": "Malwa Plateau",
+    "lat": 22.7196,
+    "lon": 75.8577,
+    "asset_type": "Rural_SUV_Bolero",
+    "loan_amount_inr": 1271000,
+    "is_thin_file": false,
+    "bureau_score": 758,
+    "obs_month": "2025-03",
+    "actual_default_90dpd": true,
+    "lead_days_before_default": 105,
+    "declared_land_ha": 5.98,
+    "gps_work_hull_ha": 6.91,
+    "gps_work_hull_polygon": [
+      [
+        22.76395,
+        75.82694
+      ],
+      [
+        22.7645,
+        75.82676
+      ],
+      [
+        22.76467,
+        75.82592
+      ],
+      [
+        22.76435,
+        75.82582
+      ],
+      [
+        22.764,
+        75.82543
+      ],
+      [
+        22.76256,
+        75.8275
+      ],
+      [
+        22.76395,
+        75.82694
+      ]
+    ],
+    "s2_sample_granule": "SAR_FALLBACK",
+    "recommended_action": "Trigger 60-Day Harvest Moratorium + Krish-e Agronomy Visit + DiGiSENSE Service Check",
+    "timeline": [
+      {
+        "month": "2024-07",
+        "relative_month": -8,
+        "rain_mm": 283.7,
+        "rain_anomaly_pct": -1.4,
+        "soil_moisture_root": 0.493,
+        "s2_veg_pct": 27.7,
+        "s2_cloud_cover": 53.5,
+        "all_weather_orbital_index": 66.4,
+        "tractor_hrs_wk": 35.1,
+        "prithvi_pd": 0.084,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-08",
+        "relative_month": -7,
+        "rain_mm": 313.4,
+        "rain_anomaly_pct": 6.0,
+        "soil_moisture_root": 0.479,
+        "s2_veg_pct": 23.6,
+        "s2_cloud_cover": 57.9,
+        "all_weather_orbital_index": 67.9,
+        "tractor_hrs_wk": 30.3,
+        "prithvi_pd": 0.102,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-09",
+        "relative_month": -6,
+        "rain_mm": 230.5,
+        "rain_anomaly_pct": -4.6,
+        "soil_moisture_root": 0.457,
+        "s2_veg_pct": 19.5,
+        "s2_cloud_cover": 62.3,
+        "all_weather_orbital_index": 69.7,
+        "tractor_hrs_wk": 29.9,
+        "prithvi_pd": 0.086,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-10",
+        "relative_month": -5,
+        "rain_mm": 25.2,
+        "rain_anomaly_pct": -2.1,
+        "soil_moisture_root": 0.362,
+        "s2_veg_pct": 35.6,
+        "s2_cloud_cover": 35.6,
+        "all_weather_orbital_index": 49.6,
+        "tractor_hrs_wk": 32.9,
+        "prithvi_pd": 0.034,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-11",
+        "relative_month": -4,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -20.4,
+        "soil_moisture_root": 0.281,
+        "s2_veg_pct": 18.2,
+        "s2_cloud_cover": 0.0,
+        "all_weather_orbital_index": 18.2,
+        "tractor_hrs_wk": 29.8,
+        "prithvi_pd": 0.073,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-12",
+        "relative_month": -3,
+        "rain_mm": 9.8,
+        "rain_anomaly_pct": -37.1,
+        "soil_moisture_root": 0.278,
+        "s2_veg_pct": 43.5,
+        "s2_cloud_cover": 20.8,
+        "all_weather_orbital_index": 45.0,
+        "tractor_hrs_wk": 30.3,
+        "prithvi_pd": 0.086,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-01",
+        "relative_month": -2,
+        "rain_mm": 1.6,
+        "rain_anomaly_pct": -68.8,
+        "soil_moisture_root": 0.278,
+        "s2_veg_pct": 40.3,
+        "s2_cloud_cover": 26.8,
+        "all_weather_orbital_index": 43.1,
+        "tractor_hrs_wk": 22.7,
+        "prithvi_pd": 0.221,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-02",
+        "relative_month": -1,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -57.5,
+        "soil_moisture_root": 0.277,
+        "s2_veg_pct": 37.0,
+        "s2_cloud_cover": 32.8,
+        "all_weather_orbital_index": 41.5,
+        "tractor_hrs_wk": 13.3,
+        "prithvi_pd": 0.571,
+        "emi_status": "Paid On-Time (Watch)"
+      },
+      {
+        "month": "2025-03",
+        "relative_month": 0,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -93.2,
+        "soil_moisture_root": 0.275,
+        "s2_veg_pct": 33.8,
+        "s2_cloud_cover": 38.8,
+        "all_weather_orbital_index": 40.1,
+        "tractor_hrs_wk": 12.4,
+        "prithvi_pd": 0.761,
+        "emi_status": "Paid On-Time (PRITHVI Alert!)"
+      },
+      {
+        "month": "2025-04",
+        "relative_month": 1,
+        "rain_mm": 0.8,
+        "rain_anomaly_pct": -57.2,
+        "soil_moisture_root": 0.273,
+        "s2_veg_pct": 30.6,
+        "s2_cloud_cover": 44.8,
+        "all_weather_orbital_index": 39.0,
+        "tractor_hrs_wk": 12.8,
+        "prithvi_pd": 0.842,
+        "emi_status": "30+ DPD (First Bounce)"
+      },
+      {
+        "month": "2025-05",
+        "relative_month": 2,
+        "rain_mm": 37.1,
+        "rain_anomaly_pct": 93.1,
+        "soil_moisture_root": 0.27,
+        "s2_veg_pct": 27.4,
+        "s2_cloud_cover": 50.8,
+        "all_weather_orbital_index": 38.1,
+        "tractor_hrs_wk": 10.9,
+        "prithvi_pd": 0.908,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      },
+      {
+        "month": "2025-06",
+        "relative_month": 3,
+        "rain_mm": 145.3,
+        "rain_anomaly_pct": 11.1,
+        "soil_moisture_root": 0.32,
+        "s2_veg_pct": 24.1,
+        "s2_cloud_cover": 56.8,
+        "all_weather_orbital_index": 46.1,
+        "tractor_hrs_wk": 10.3,
+        "prithvi_pd": 0.932,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      }
+    ]
+  },
+  {
+    "loan_id": "MMFSL-004408",
+    "cleanroom_token": "CRTK_7f26a6e535d376cd34ee",
+    "district_id": "MP_VIDISHA",
+    "district_name": "Vidisha",
+    "state": "Madhya Pradesh",
+    "agro_zone": "Vindhya Plateau",
+    "lat": 23.5251,
+    "lon": 77.8081,
+    "asset_type": "Tractor_55HP",
+    "loan_amount_inr": 465000,
+    "is_thin_file": false,
+    "bureau_score": 616,
+    "obs_month": "2024-10",
+    "actual_default_90dpd": true,
+    "lead_days_before_default": 104,
+    "declared_land_ha": 2.05,
+    "gps_work_hull_ha": 3.03,
+    "gps_work_hull_polygon": [
+      [
+        23.51381,
+        77.86377
+      ],
+      [
+        23.5135,
+        77.86383
+      ],
+      [
+        23.51268,
+        77.86296
+      ],
+      [
+        23.51268,
+        77.86317
+      ],
+      [
+        23.51214,
+        77.86356
+      ],
+      [
+        23.5124,
+        77.86489
+      ],
+      [
+        23.51381,
+        77.86377
+      ]
+    ],
+    "s2_sample_granule": "S2B_43QGG_20241002_0_L2A",
+    "recommended_action": "Trigger 60-Day Harvest Moratorium + Krish-e Agronomy Visit + DiGiSENSE Service Check",
+    "timeline": [
+      {
+        "month": "2024-02",
+        "relative_month": -8,
+        "rain_mm": 6.2,
+        "rain_anomaly_pct": -5.6,
+        "soil_moisture_root": 0.32,
+        "s2_veg_pct": 31.3,
+        "s2_cloud_cover": 35.7,
+        "all_weather_orbital_index": 42.6,
+        "tractor_hrs_wk": 29.5,
+        "prithvi_pd": 0.103,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-03",
+        "relative_month": -7,
+        "rain_mm": 1.6,
+        "rain_anomaly_pct": -5.6,
+        "soil_moisture_root": 0.302,
+        "s2_veg_pct": 24.9,
+        "s2_cloud_cover": 29.4,
+        "all_weather_orbital_index": 34.6,
+        "tractor_hrs_wk": 35.3,
+        "prithvi_pd": 0.072,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-04",
+        "relative_month": -6,
+        "rain_mm": 7.4,
+        "rain_anomaly_pct": 22.2,
+        "soil_moisture_root": 0.291,
+        "s2_veg_pct": 18.6,
+        "s2_cloud_cover": 23.1,
+        "all_weather_orbital_index": 26.9,
+        "tractor_hrs_wk": 32.0,
+        "prithvi_pd": 0.103,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-05",
+        "relative_month": -5,
+        "rain_mm": 1.0,
+        "rain_anomaly_pct": -61.0,
+        "soil_moisture_root": 0.281,
+        "s2_veg_pct": 12.2,
+        "s2_cloud_cover": 16.9,
+        "all_weather_orbital_index": 18.9,
+        "tractor_hrs_wk": 33.3,
+        "prithvi_pd": 0.078,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-06",
+        "relative_month": -4,
+        "rain_mm": 103.4,
+        "rain_anomaly_pct": -32.2,
+        "soil_moisture_root": 0.296,
+        "s2_veg_pct": 3.8,
+        "s2_cloud_cover": 54.3,
+        "all_weather_orbital_index": 32.1,
+        "tractor_hrs_wk": 32.6,
+        "prithvi_pd": 0.077,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-07",
+        "relative_month": -3,
+        "rain_mm": 452.6,
+        "rain_anomaly_pct": -14.7,
+        "soil_moisture_root": 0.483,
+        "s2_veg_pct": 14.7,
+        "s2_cloud_cover": 82.9,
+        "all_weather_orbital_index": 85.5,
+        "tractor_hrs_wk": 34.0,
+        "prithvi_pd": 0.061,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-08",
+        "relative_month": -2,
+        "rain_mm": 447.1,
+        "rain_anomaly_pct": -1.9,
+        "soil_moisture_root": 0.49,
+        "s2_veg_pct": 52.8,
+        "s2_cloud_cover": 87.0,
+        "all_weather_orbital_index": 92.9,
+        "tractor_hrs_wk": 22.8,
+        "prithvi_pd": 0.204,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-09",
+        "relative_month": -1,
+        "rain_mm": 337.8,
+        "rain_anomaly_pct": 9.3,
+        "soil_moisture_root": 0.455,
+        "s2_veg_pct": 18.9,
+        "s2_cloud_cover": 82.9,
+        "all_weather_orbital_index": 86.1,
+        "tractor_hrs_wk": 13.0,
+        "prithvi_pd": 0.458,
+        "emi_status": "Paid On-Time (Watch)"
+      },
+      {
+        "month": "2024-10",
+        "relative_month": 0,
+        "rain_mm": 10.4,
+        "rain_anomaly_pct": 20.2,
+        "soil_moisture_root": 0.333,
+        "s2_veg_pct": 42.2,
+        "s2_cloud_cover": 17.1,
+        "all_weather_orbital_index": 46.4,
+        "tractor_hrs_wk": 12.0,
+        "prithvi_pd": 0.755,
+        "emi_status": "Paid On-Time (PRITHVI Alert!)"
+      },
+      {
+        "month": "2024-11",
+        "relative_month": 1,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": 24.2,
+        "soil_moisture_root": 0.31,
+        "s2_veg_pct": 16.2,
+        "s2_cloud_cover": 0.5,
+        "all_weather_orbital_index": 16.4,
+        "tractor_hrs_wk": 10.1,
+        "prithvi_pd": 0.813,
+        "emi_status": "30+ DPD (First Bounce)"
+      },
+      {
+        "month": "2024-12",
+        "relative_month": 2,
+        "rain_mm": 20.8,
+        "rain_anomaly_pct": -19.9,
+        "soil_moisture_root": 0.301,
+        "s2_veg_pct": 30.2,
+        "s2_cloud_cover": 18.7,
+        "all_weather_orbital_index": 35.3,
+        "tractor_hrs_wk": 10.2,
+        "prithvi_pd": 0.9,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      },
+      {
+        "month": "2025-01",
+        "relative_month": 3,
+        "rain_mm": 2.9,
+        "rain_anomaly_pct": -35.9,
+        "soil_moisture_root": 0.317,
+        "s2_veg_pct": 26.5,
+        "s2_cloud_cover": 25.6,
+        "all_weather_orbital_index": 35.6,
+        "tractor_hrs_wk": 5.5,
+        "prithvi_pd": 0.901,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      }
+    ]
+  },
+  {
+    "loan_id": "MMFSL-008911",
+    "cleanroom_token": "CRTK_8bf1e4af33f12a270b24",
+    "district_id": "MP_VIDISHA",
+    "district_name": "Vidisha",
+    "state": "Madhya Pradesh",
+    "agro_zone": "Vindhya Plateau",
+    "lat": 23.5251,
+    "lon": 77.8081,
+    "asset_type": "Tractor_55HP",
+    "loan_amount_inr": 783000,
+    "is_thin_file": true,
+    "bureau_score": 637,
+    "obs_month": "2025-03",
+    "actual_default_90dpd": true,
+    "lead_days_before_default": 103,
+    "declared_land_ha": 1.32,
+    "gps_work_hull_ha": 2.06,
+    "gps_work_hull_polygon": [
+      [
+        23.56053,
+        77.80579
+      ],
+      [
+        23.56084,
+        77.80564
+      ],
+      [
+        23.56122,
+        77.80555
+      ],
+      [
+        23.56097,
+        77.80494
+      ],
+      [
+        23.55973,
+        77.80542
+      ],
+      [
+        23.56024,
+        77.80564
+      ],
+      [
+        23.56053,
+        77.80579
+      ]
+    ],
+    "s2_sample_granule": "SAR_FALLBACK",
+    "recommended_action": "Trigger 60-Day Harvest Moratorium + Krish-e Agronomy Visit + DiGiSENSE Service Check",
+    "timeline": [
+      {
+        "month": "2024-07",
+        "relative_month": -8,
+        "rain_mm": 452.6,
+        "rain_anomaly_pct": -14.7,
+        "soil_moisture_root": 0.483,
+        "s2_veg_pct": 14.7,
+        "s2_cloud_cover": 82.9,
+        "all_weather_orbital_index": 85.5,
+        "tractor_hrs_wk": 32.3,
+        "prithvi_pd": 0.092,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-08",
+        "relative_month": -7,
+        "rain_mm": 447.1,
+        "rain_anomaly_pct": -1.9,
+        "soil_moisture_root": 0.49,
+        "s2_veg_pct": 52.8,
+        "s2_cloud_cover": 87.0,
+        "all_weather_orbital_index": 92.9,
+        "tractor_hrs_wk": 29.3,
+        "prithvi_pd": 0.072,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-09",
+        "relative_month": -6,
+        "rain_mm": 337.8,
+        "rain_anomaly_pct": 9.3,
+        "soil_moisture_root": 0.455,
+        "s2_veg_pct": 18.9,
+        "s2_cloud_cover": 82.9,
+        "all_weather_orbital_index": 86.1,
+        "tractor_hrs_wk": 31.1,
+        "prithvi_pd": 0.035,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-10",
+        "relative_month": -5,
+        "rain_mm": 10.4,
+        "rain_anomaly_pct": 20.2,
+        "soil_moisture_root": 0.333,
+        "s2_veg_pct": 42.2,
+        "s2_cloud_cover": 17.1,
+        "all_weather_orbital_index": 46.4,
+        "tractor_hrs_wk": 31.1,
+        "prithvi_pd": 0.101,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-11",
+        "relative_month": -4,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": 24.2,
+        "soil_moisture_root": 0.31,
+        "s2_veg_pct": 16.2,
+        "s2_cloud_cover": 0.5,
+        "all_weather_orbital_index": 16.4,
+        "tractor_hrs_wk": 35.7,
+        "prithvi_pd": 0.123,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-12",
+        "relative_month": -3,
+        "rain_mm": 20.8,
+        "rain_anomaly_pct": -19.9,
+        "soil_moisture_root": 0.301,
+        "s2_veg_pct": 30.2,
+        "s2_cloud_cover": 18.7,
+        "all_weather_orbital_index": 35.3,
+        "tractor_hrs_wk": 30.7,
+        "prithvi_pd": 0.104,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-01",
+        "relative_month": -2,
+        "rain_mm": 2.9,
+        "rain_anomaly_pct": -35.9,
+        "soil_moisture_root": 0.317,
+        "s2_veg_pct": 26.5,
+        "s2_cloud_cover": 25.6,
+        "all_weather_orbital_index": 35.6,
+        "tractor_hrs_wk": 21.8,
+        "prithvi_pd": 0.207,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-02",
+        "relative_month": -1,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -32.8,
+        "soil_moisture_root": 0.28,
+        "s2_veg_pct": 22.8,
+        "s2_cloud_cover": 32.5,
+        "all_weather_orbital_index": 32.0,
+        "tractor_hrs_wk": 15.1,
+        "prithvi_pd": 0.56,
+        "emi_status": "Paid On-Time (Watch)"
+      },
+      {
+        "month": "2025-03",
+        "relative_month": 0,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -89.7,
+        "soil_moisture_root": 0.278,
+        "s2_veg_pct": 19.0,
+        "s2_cloud_cover": 39.4,
+        "all_weather_orbital_index": 31.6,
+        "tractor_hrs_wk": 10.7,
+        "prithvi_pd": 0.76,
+        "emi_status": "Paid On-Time (PRITHVI Alert!)"
+      },
+      {
+        "month": "2025-04",
+        "relative_month": 1,
+        "rain_mm": 1.3,
+        "rain_anomaly_pct": -70.5,
+        "soil_moisture_root": 0.276,
+        "s2_veg_pct": 15.3,
+        "s2_cloud_cover": 46.3,
+        "all_weather_orbital_index": 31.5,
+        "tractor_hrs_wk": 13.6,
+        "prithvi_pd": 0.838,
+        "emi_status": "30+ DPD (First Bounce)"
+      },
+      {
+        "month": "2025-05",
+        "relative_month": 2,
+        "rain_mm": 36.7,
+        "rain_anomaly_pct": 48.3,
+        "soil_moisture_root": 0.27,
+        "s2_veg_pct": 11.6,
+        "s2_cloud_cover": 53.2,
+        "all_weather_orbital_index": 31.3,
+        "tractor_hrs_wk": 8.9,
+        "prithvi_pd": 0.904,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      },
+      {
+        "month": "2025-06",
+        "relative_month": 3,
+        "rain_mm": 176.4,
+        "rain_anomaly_pct": 30.1,
+        "soil_moisture_root": 0.323,
+        "s2_veg_pct": 7.9,
+        "s2_cloud_cover": 60.1,
+        "all_weather_orbital_index": 41.4,
+        "tractor_hrs_wk": 11.3,
+        "prithvi_pd": 0.873,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      }
+    ]
+  },
+  {
+    "loan_id": "MMFSL-007069",
+    "cleanroom_token": "CRTK_4680fd6198a6a6702e18",
+    "district_id": "UP_LUCKNOW",
+    "district_name": "Lucknow",
+    "state": "Uttar Pradesh",
+    "agro_zone": "Central Gangetic Plain",
+    "lat": 26.8467,
+    "lon": 80.9462,
+    "asset_type": "Rural_SUV_Bolero",
+    "loan_amount_inr": 850000,
+    "is_thin_file": true,
+    "bureau_score": 663,
+    "obs_month": "2025-05",
+    "actual_default_90dpd": true,
+    "lead_days_before_default": 102,
+    "declared_land_ha": 1.06,
+    "gps_work_hull_ha": 1.75,
+    "gps_work_hull_polygon": [
+      [
+        26.78163,
+        80.98869
+      ],
+      [
+        26.78228,
+        80.98814
+      ],
+      [
+        26.78224,
+        80.98791
+      ],
+      [
+        26.78205,
+        80.98782
+      ],
+      [
+        26.78081,
+        80.98794
+      ],
+      [
+        26.78118,
+        80.98879
+      ],
+      [
+        26.78163,
+        80.98869
+      ]
+    ],
+    "s2_sample_granule": "SAR_FALLBACK",
+    "recommended_action": "Trigger 60-Day Harvest Moratorium + Krish-e Agronomy Visit + DiGiSENSE Service Check",
+    "timeline": [
+      {
+        "month": "2024-09",
+        "relative_month": -8,
+        "rain_mm": 251.6,
+        "rain_anomaly_pct": 25.0,
+        "soil_moisture_root": 0.387,
+        "s2_veg_pct": 66.6,
+        "s2_cloud_cover": 51.6,
+        "all_weather_orbital_index": 74.5,
+        "tractor_hrs_wk": 32.5,
+        "prithvi_pd": 0.071,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-10",
+        "relative_month": -7,
+        "rain_mm": 9.2,
+        "rain_anomaly_pct": 3.0,
+        "soil_moisture_root": 0.283,
+        "s2_veg_pct": 53.3,
+        "s2_cloud_cover": 24.4,
+        "all_weather_orbital_index": 53.0,
+        "tractor_hrs_wk": 28.3,
+        "prithvi_pd": 0.071,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-11",
+        "relative_month": -6,
+        "rain_mm": 0.3,
+        "rain_anomaly_pct": -9.5,
+        "soil_moisture_root": 0.194,
+        "s2_veg_pct": 2.4,
+        "s2_cloud_cover": 0.0,
+        "all_weather_orbital_index": 2.4,
+        "tractor_hrs_wk": 33.8,
+        "prithvi_pd": 0.072,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-12",
+        "relative_month": -5,
+        "rain_mm": 4.9,
+        "rain_anomaly_pct": -81.3,
+        "soil_moisture_root": 0.167,
+        "s2_veg_pct": 11.0,
+        "s2_cloud_cover": 16.8,
+        "all_weather_orbital_index": 12.4,
+        "tractor_hrs_wk": 32.0,
+        "prithvi_pd": 0.106,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-01",
+        "relative_month": -4,
+        "rain_mm": 0.7,
+        "rain_anomaly_pct": -70.5,
+        "soil_moisture_root": 0.296,
+        "s2_veg_pct": 9.2,
+        "s2_cloud_cover": 26.7,
+        "all_weather_orbital_index": 21.7,
+        "tractor_hrs_wk": 32.4,
+        "prithvi_pd": 0.111,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-02",
+        "relative_month": -3,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -83.6,
+        "soil_moisture_root": 0.212,
+        "s2_veg_pct": 7.3,
+        "s2_cloud_cover": 36.7,
+        "all_weather_orbital_index": 16.4,
+        "tractor_hrs_wk": 34.3,
+        "prithvi_pd": 0.109,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-03",
+        "relative_month": -2,
+        "rain_mm": 0.3,
+        "rain_anomaly_pct": -95.0,
+        "soil_moisture_root": 0.171,
+        "s2_veg_pct": 5.5,
+        "s2_cloud_cover": 46.6,
+        "all_weather_orbital_index": 12.4,
+        "tractor_hrs_wk": 23.3,
+        "prithvi_pd": 0.346,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-04",
+        "relative_month": -1,
+        "rain_mm": 2.6,
+        "rain_anomaly_pct": -93.4,
+        "soil_moisture_root": 0.156,
+        "s2_veg_pct": 3.7,
+        "s2_cloud_cover": 56.5,
+        "all_weather_orbital_index": 10.6,
+        "tractor_hrs_wk": 12.7,
+        "prithvi_pd": 0.518,
+        "emi_status": "Paid On-Time (Watch)"
+      },
+      {
+        "month": "2025-05",
+        "relative_month": 0,
+        "rain_mm": 21.6,
+        "rain_anomaly_pct": -50.9,
+        "soil_moisture_root": 0.151,
+        "s2_veg_pct": 1.8,
+        "s2_cloud_cover": 66.4,
+        "all_weather_orbital_index": 10.2,
+        "tractor_hrs_wk": 13.6,
+        "prithvi_pd": 0.674,
+        "emi_status": "Paid On-Time (PRITHVI Alert!)"
+      },
+      {
+        "month": "2025-06",
+        "relative_month": 1,
+        "rain_mm": 141.9,
+        "rain_anomaly_pct": 23.8,
+        "soil_moisture_root": 0.187,
+        "s2_veg_pct": 0.0,
+        "s2_cloud_cover": 76.3,
+        "all_weather_orbital_index": 18.9,
+        "tractor_hrs_wk": 13.7,
+        "prithvi_pd": 0.841,
+        "emi_status": "30+ DPD (First Bounce)"
+      },
+      {
+        "month": "2025-07",
+        "relative_month": 2,
+        "rain_mm": 197.0,
+        "rain_anomaly_pct": -19.1,
+        "soil_moisture_root": 0.321,
+        "s2_veg_pct": 2.8,
+        "s2_cloud_cover": 90.8,
+        "all_weather_orbital_index": 54.1,
+        "tractor_hrs_wk": 9.2,
+        "prithvi_pd": 0.909,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      },
+      {
+        "month": "2025-08",
+        "relative_month": 3,
+        "rain_mm": 304.9,
+        "rain_anomaly_pct": -1.5,
+        "soil_moisture_root": 0.335,
+        "s2_veg_pct": 20.2,
+        "s2_cloud_cover": 82.9,
+        "all_weather_orbital_index": 59.1,
+        "tractor_hrs_wk": 9.9,
+        "prithvi_pd": 0.875,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      }
+    ]
+  },
+  {
+    "loan_id": "MMFSL-006033",
+    "cleanroom_token": "CRTK_dc6d85d0533fd0e9a7b6",
+    "district_id": "MH_AHMEDNAGAR",
+    "district_name": "Ahmednagar",
+    "state": "Maharashtra",
+    "agro_zone": "Scarcity Zone",
+    "lat": 19.0948,
+    "lon": 74.748,
+    "asset_type": "Tractor_45HP",
+    "loan_amount_inr": 725000,
+    "is_thin_file": false,
+    "bureau_score": 624,
+    "obs_month": "2025-01",
+    "actual_default_90dpd": true,
+    "lead_days_before_default": 101,
+    "declared_land_ha": 1.41,
+    "gps_work_hull_ha": 1.71,
+    "gps_work_hull_polygon": [
+      [
+        19.10023,
+        74.67178
+      ],
+      [
+        19.09961,
+        74.67072
+      ],
+      [
+        19.09952,
+        74.6706
+      ],
+      [
+        19.09886,
+        74.67085
+      ],
+      [
+        19.09911,
+        74.67114
+      ],
+      [
+        19.09926,
+        74.67189
+      ],
+      [
+        19.10023,
+        74.67178
+      ]
+    ],
+    "s2_sample_granule": "SAR_FALLBACK",
+    "recommended_action": "Trigger 60-Day Harvest Moratorium + Krish-e Agronomy Visit + DiGiSENSE Service Check",
+    "timeline": [
+      {
+        "month": "2024-05",
+        "relative_month": -8,
+        "rain_mm": 13.9,
+        "rain_anomaly_pct": -79.4,
+        "soil_moisture_root": 0.282,
+        "s2_veg_pct": 9.9,
+        "s2_cloud_cover": 5.4,
+        "all_weather_orbital_index": 12.2,
+        "tractor_hrs_wk": 29.0,
+        "prithvi_pd": 0.058,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-06",
+        "relative_month": -7,
+        "rain_mm": 247.6,
+        "rain_anomaly_pct": 12.7,
+        "soil_moisture_root": 0.419,
+        "s2_veg_pct": 15.1,
+        "s2_cloud_cover": 68.7,
+        "all_weather_orbital_index": 67.3,
+        "tractor_hrs_wk": 35.1,
+        "prithvi_pd": 0.095,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-07",
+        "relative_month": -6,
+        "rain_mm": 393.0,
+        "rain_anomaly_pct": 31.4,
+        "soil_moisture_root": 0.48,
+        "s2_veg_pct": 2.7,
+        "s2_cloud_cover": 97.3,
+        "all_weather_orbital_index": 85.4,
+        "tractor_hrs_wk": 32.9,
+        "prithvi_pd": 0.099,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-08",
+        "relative_month": -5,
+        "rain_mm": 242.4,
+        "rain_anomaly_pct": 41.5,
+        "soil_moisture_root": 0.48,
+        "s2_veg_pct": 6.6,
+        "s2_cloud_cover": 91.6,
+        "all_weather_orbital_index": 86.0,
+        "tractor_hrs_wk": 33.3,
+        "prithvi_pd": 0.099,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-09",
+        "relative_month": -4,
+        "rain_mm": 168.1,
+        "rain_anomaly_pct": 14.1,
+        "soil_moisture_root": 0.444,
+        "s2_veg_pct": 43.0,
+        "s2_cloud_cover": 67.4,
+        "all_weather_orbital_index": 80.2,
+        "tractor_hrs_wk": 30.2,
+        "prithvi_pd": 0.085,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-10",
+        "relative_month": -3,
+        "rain_mm": 121.6,
+        "rain_anomaly_pct": 0.9,
+        "soil_moisture_root": 0.425,
+        "s2_veg_pct": 50.5,
+        "s2_cloud_cover": 45.6,
+        "all_weather_orbital_index": 69.9,
+        "tractor_hrs_wk": 28.5,
+        "prithvi_pd": 0.106,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-11",
+        "relative_month": -2,
+        "rain_mm": 0.1,
+        "rain_anomaly_pct": -16.0,
+        "soil_moisture_root": 0.291,
+        "s2_veg_pct": 26.3,
+        "s2_cloud_cover": 8.7,
+        "all_weather_orbital_index": 28.8,
+        "tractor_hrs_wk": 23.8,
+        "prithvi_pd": 0.328,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-12",
+        "relative_month": -1,
+        "rain_mm": 9.8,
+        "rain_anomaly_pct": 23.6,
+        "soil_moisture_root": 0.273,
+        "s2_veg_pct": 22.7,
+        "s2_cloud_cover": 21.0,
+        "all_weather_orbital_index": 28.3,
+        "tractor_hrs_wk": 15.9,
+        "prithvi_pd": 0.592,
+        "emi_status": "Paid On-Time (Watch)"
+      },
+      {
+        "month": "2025-01",
+        "relative_month": 0,
+        "rain_mm": 0.5,
+        "rain_anomaly_pct": -25.5,
+        "soil_moisture_root": 0.279,
+        "s2_veg_pct": 21.3,
+        "s2_cloud_cover": 30.6,
+        "all_weather_orbital_index": 30.4,
+        "tractor_hrs_wk": 9.2,
+        "prithvi_pd": 0.762,
+        "emi_status": "Paid On-Time (PRITHVI Alert!)"
+      },
+      {
+        "month": "2025-02",
+        "relative_month": 1,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": 30.8,
+        "soil_moisture_root": 0.284,
+        "s2_veg_pct": 19.8,
+        "s2_cloud_cover": 40.3,
+        "all_weather_orbital_index": 33.0,
+        "tractor_hrs_wk": 8.6,
+        "prithvi_pd": 0.884,
+        "emi_status": "30+ DPD (First Bounce)"
+      },
+      {
+        "month": "2025-03",
+        "relative_month": 2,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -44.0,
+        "soil_moisture_root": 0.28,
+        "s2_veg_pct": 18.4,
+        "s2_cloud_cover": 49.9,
+        "all_weather_orbital_index": 34.9,
+        "tractor_hrs_wk": 10.5,
+        "prithvi_pd": 0.931,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      },
+      {
+        "month": "2025-04",
+        "relative_month": 3,
+        "rain_mm": 0.9,
+        "rain_anomaly_pct": -51.0,
+        "soil_moisture_root": 0.279,
+        "s2_veg_pct": 17.0,
+        "s2_cloud_cover": 59.5,
+        "all_weather_orbital_index": 37.2,
+        "tractor_hrs_wk": 10.5,
+        "prithvi_pd": 0.906,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      }
+    ]
+  },
+  {
+    "loan_id": "MMFSL-005326",
+    "cleanroom_token": "CRTK_0aadd4ad21208b4b2159",
+    "district_id": "MH_AHMEDNAGAR",
+    "district_name": "Ahmednagar",
+    "state": "Maharashtra",
+    "agro_zone": "Scarcity Zone",
+    "lat": 19.0948,
+    "lon": 74.748,
+    "asset_type": "EV_3W_Treo",
+    "loan_amount_inr": 235000,
+    "is_thin_file": true,
+    "bureau_score": -1,
+    "obs_month": "2025-01",
+    "actual_default_90dpd": true,
+    "lead_days_before_default": 101,
+    "declared_land_ha": 1.44,
+    "gps_work_hull_ha": 1.43,
+    "gps_work_hull_polygon": [
+      [
+        19.11186,
+        74.81132
+      ],
+      [
+        19.11203,
+        74.81062
+      ],
+      [
+        19.11168,
+        74.81035
+      ],
+      [
+        19.11088,
+        74.81119
+      ],
+      [
+        19.11096,
+        74.8113
+      ],
+      [
+        19.11132,
+        74.8116
+      ],
+      [
+        19.11186,
+        74.81132
+      ]
+    ],
+    "s2_sample_granule": "SAR_FALLBACK",
+    "recommended_action": "Trigger 60-Day Harvest Moratorium + Krish-e Agronomy Visit + DiGiSENSE Service Check",
+    "timeline": [
+      {
+        "month": "2024-05",
+        "relative_month": -8,
+        "rain_mm": 13.9,
+        "rain_anomaly_pct": -79.4,
+        "soil_moisture_root": 0.282,
+        "s2_veg_pct": 9.9,
+        "s2_cloud_cover": 5.4,
+        "all_weather_orbital_index": 12.2,
+        "tractor_hrs_wk": 37.2,
+        "prithvi_pd": 0.085,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-06",
+        "relative_month": -7,
+        "rain_mm": 247.6,
+        "rain_anomaly_pct": 12.7,
+        "soil_moisture_root": 0.419,
+        "s2_veg_pct": 15.1,
+        "s2_cloud_cover": 68.7,
+        "all_weather_orbital_index": 67.3,
+        "tractor_hrs_wk": 33.9,
+        "prithvi_pd": 0.063,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-07",
+        "relative_month": -6,
+        "rain_mm": 393.0,
+        "rain_anomaly_pct": 31.4,
+        "soil_moisture_root": 0.48,
+        "s2_veg_pct": 2.7,
+        "s2_cloud_cover": 97.3,
+        "all_weather_orbital_index": 85.4,
+        "tractor_hrs_wk": 35.3,
+        "prithvi_pd": 0.066,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-08",
+        "relative_month": -5,
+        "rain_mm": 242.4,
+        "rain_anomaly_pct": 41.5,
+        "soil_moisture_root": 0.48,
+        "s2_veg_pct": 6.6,
+        "s2_cloud_cover": 91.6,
+        "all_weather_orbital_index": 86.0,
+        "tractor_hrs_wk": 32.9,
+        "prithvi_pd": 0.075,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-09",
+        "relative_month": -4,
+        "rain_mm": 168.1,
+        "rain_anomaly_pct": 14.1,
+        "soil_moisture_root": 0.444,
+        "s2_veg_pct": 43.0,
+        "s2_cloud_cover": 67.4,
+        "all_weather_orbital_index": 80.2,
+        "tractor_hrs_wk": 29.8,
+        "prithvi_pd": 0.076,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-10",
+        "relative_month": -3,
+        "rain_mm": 121.6,
+        "rain_anomaly_pct": 0.9,
+        "soil_moisture_root": 0.425,
+        "s2_veg_pct": 50.5,
+        "s2_cloud_cover": 45.6,
+        "all_weather_orbital_index": 69.9,
+        "tractor_hrs_wk": 31.6,
+        "prithvi_pd": 0.087,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-11",
+        "relative_month": -2,
+        "rain_mm": 0.1,
+        "rain_anomaly_pct": -16.0,
+        "soil_moisture_root": 0.291,
+        "s2_veg_pct": 26.3,
+        "s2_cloud_cover": 8.7,
+        "all_weather_orbital_index": 28.8,
+        "tractor_hrs_wk": 24.7,
+        "prithvi_pd": 0.275,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-12",
+        "relative_month": -1,
+        "rain_mm": 9.8,
+        "rain_anomaly_pct": 23.6,
+        "soil_moisture_root": 0.273,
+        "s2_veg_pct": 22.7,
+        "s2_cloud_cover": 21.0,
+        "all_weather_orbital_index": 28.3,
+        "tractor_hrs_wk": 15.3,
+        "prithvi_pd": 0.606,
+        "emi_status": "Paid On-Time (Watch)"
+      },
+      {
+        "month": "2025-01",
+        "relative_month": 0,
+        "rain_mm": 0.5,
+        "rain_anomaly_pct": -25.5,
+        "soil_moisture_root": 0.279,
+        "s2_veg_pct": 21.3,
+        "s2_cloud_cover": 30.6,
+        "all_weather_orbital_index": 30.4,
+        "tractor_hrs_wk": 9.6,
+        "prithvi_pd": 0.707,
+        "emi_status": "Paid On-Time (PRITHVI Alert!)"
+      },
+      {
+        "month": "2025-02",
+        "relative_month": 1,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": 30.8,
+        "soil_moisture_root": 0.284,
+        "s2_veg_pct": 19.8,
+        "s2_cloud_cover": 40.3,
+        "all_weather_orbital_index": 33.0,
+        "tractor_hrs_wk": 10.8,
+        "prithvi_pd": 0.824,
+        "emi_status": "30+ DPD (First Bounce)"
+      },
+      {
+        "month": "2025-03",
+        "relative_month": 2,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -44.0,
+        "soil_moisture_root": 0.28,
+        "s2_veg_pct": 18.4,
+        "s2_cloud_cover": 49.9,
+        "all_weather_orbital_index": 34.9,
+        "tractor_hrs_wk": 6.5,
+        "prithvi_pd": 0.935,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      },
+      {
+        "month": "2025-04",
+        "relative_month": 3,
+        "rain_mm": 0.9,
+        "rain_anomaly_pct": -51.0,
+        "soil_moisture_root": 0.279,
+        "s2_veg_pct": 17.0,
+        "s2_cloud_cover": 59.5,
+        "all_weather_orbital_index": 37.2,
+        "tractor_hrs_wk": 9.3,
+        "prithvi_pd": 0.925,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      }
+    ]
+  },
+  {
+    "loan_id": "MMFSL-007232",
+    "cleanroom_token": "CRTK_06c83a86989ab8872500",
+    "district_id": "MH_YAVATMAL",
+    "district_name": "Yavatmal",
+    "state": "Maharashtra",
+    "agro_zone": "Vidarbha Rainfed",
+    "lat": 20.3888,
+    "lon": 78.1204,
+    "asset_type": "Tractor_45HP",
+    "loan_amount_inr": 558000,
+    "is_thin_file": false,
+    "bureau_score": 710,
+    "obs_month": "2024-11",
+    "actual_default_90dpd": true,
+    "lead_days_before_default": 100,
+    "declared_land_ha": 1.49,
+    "gps_work_hull_ha": 1.65,
+    "gps_work_hull_polygon": [
+      [
+        20.44444,
+        78.18562
+      ],
+      [
+        20.44431,
+        78.18491
+      ],
+      [
+        20.44356,
+        78.18461
+      ],
+      [
+        20.44345,
+        78.18457
+      ],
+      [
+        20.44285,
+        78.18514
+      ],
+      [
+        20.44359,
+        78.18588
+      ],
+      [
+        20.44444,
+        78.18562
+      ]
+    ],
+    "s2_sample_granule": "S2B_44QKH_20241101_0_L2A",
+    "recommended_action": "Trigger 60-Day Harvest Moratorium + Krish-e Agronomy Visit + DiGiSENSE Service Check",
+    "timeline": [
+      {
+        "month": "2024-03",
+        "relative_month": -8,
+        "rain_mm": 18.3,
+        "rain_anomaly_pct": 120.8,
+        "soil_moisture_root": 0.189,
+        "s2_veg_pct": 16.9,
+        "s2_cloud_cover": 30.2,
+        "all_weather_orbital_index": 19.4,
+        "tractor_hrs_wk": 35.7,
+        "prithvi_pd": 0.09,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-04",
+        "relative_month": -7,
+        "rain_mm": 42.9,
+        "rain_anomaly_pct": 58.3,
+        "soil_moisture_root": 0.186,
+        "s2_veg_pct": 9.9,
+        "s2_cloud_cover": 31.0,
+        "all_weather_orbital_index": 14.4,
+        "tractor_hrs_wk": 33.8,
+        "prithvi_pd": 0.064,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-05",
+        "relative_month": -6,
+        "rain_mm": 12.2,
+        "rain_anomaly_pct": -30.2,
+        "soil_moisture_root": 0.171,
+        "s2_veg_pct": 2.9,
+        "s2_cloud_cover": 31.8,
+        "all_weather_orbital_index": 8.4,
+        "tractor_hrs_wk": 30.2,
+        "prithvi_pd": 0.046,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-06",
+        "relative_month": -5,
+        "rain_mm": 232.8,
+        "rain_anomaly_pct": 9.7,
+        "soil_moisture_root": 0.197,
+        "s2_veg_pct": 2.5,
+        "s2_cloud_cover": 67.5,
+        "all_weather_orbital_index": 19.5,
+        "tractor_hrs_wk": 30.7,
+        "prithvi_pd": 0.096,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-07",
+        "relative_month": -4,
+        "rain_mm": 500.8,
+        "rain_anomaly_pct": 5.2,
+        "soil_moisture_root": 0.383,
+        "s2_veg_pct": 0.0,
+        "s2_cloud_cover": 99.5,
+        "all_weather_orbital_index": 68.8,
+        "tractor_hrs_wk": 32.1,
+        "prithvi_pd": 0.051,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-08",
+        "relative_month": -3,
+        "rain_mm": 259.8,
+        "rain_anomaly_pct": 9.8,
+        "soil_moisture_root": 0.402,
+        "s2_veg_pct": 53.0,
+        "s2_cloud_cover": 80.2,
+        "all_weather_orbital_index": 79.7,
+        "tractor_hrs_wk": 32.6,
+        "prithvi_pd": 0.079,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-09",
+        "relative_month": -2,
+        "rain_mm": 236.2,
+        "rain_anomaly_pct": 1.1,
+        "soil_moisture_root": 0.38,
+        "s2_veg_pct": 10.7,
+        "s2_cloud_cover": 84.8,
+        "all_weather_orbital_index": 69.4,
+        "tractor_hrs_wk": 21.7,
+        "prithvi_pd": 0.237,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-10",
+        "relative_month": -1,
+        "rain_mm": 60.6,
+        "rain_anomaly_pct": -1.3,
+        "soil_moisture_root": 0.273,
+        "s2_veg_pct": 76.6,
+        "s2_cloud_cover": 27.4,
+        "all_weather_orbital_index": 69.1,
+        "tractor_hrs_wk": 14.3,
+        "prithvi_pd": 0.578,
+        "emi_status": "Paid On-Time (Watch)"
+      },
+      {
+        "month": "2024-11",
+        "relative_month": 0,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -10.2,
+        "soil_moisture_root": 0.22,
+        "s2_veg_pct": 50.3,
+        "s2_cloud_cover": 11.5,
+        "all_weather_orbital_index": 48.5,
+        "tractor_hrs_wk": 12.8,
+        "prithvi_pd": 0.774,
+        "emi_status": "Paid On-Time (PRITHVI Alert!)"
+      },
+      {
+        "month": "2024-12",
+        "relative_month": 1,
+        "rain_mm": 7.1,
+        "rain_anomaly_pct": -21.1,
+        "soil_moisture_root": 0.237,
+        "s2_veg_pct": 32.8,
+        "s2_cloud_cover": 13.9,
+        "all_weather_orbital_index": 33.7,
+        "tractor_hrs_wk": 10.5,
+        "prithvi_pd": 0.854,
+        "emi_status": "30+ DPD (First Bounce)"
+      },
+      {
+        "month": "2025-01",
+        "relative_month": 2,
+        "rain_mm": 1.0,
+        "rain_anomaly_pct": -70.6,
+        "soil_moisture_root": 0.22,
+        "s2_veg_pct": 27.5,
+        "s2_cloud_cover": 27.6,
+        "all_weather_orbital_index": 29.4,
+        "tractor_hrs_wk": 10.8,
+        "prithvi_pd": 0.904,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      },
+      {
+        "month": "2025-02",
+        "relative_month": 3,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -56.6,
+        "soil_moisture_root": 0.183,
+        "s2_veg_pct": 22.2,
+        "s2_cloud_cover": 41.2,
+        "all_weather_orbital_index": 22.9,
+        "tractor_hrs_wk": 8.9,
+        "prithvi_pd": 0.921,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      }
+    ]
+  },
+  {
+    "loan_id": "MMFSL-006833",
+    "cleanroom_token": "CRTK_f3465ab3a40247baa6d8",
+    "district_id": "MP_INDORE",
+    "district_name": "Indore",
+    "state": "Madhya Pradesh",
+    "agro_zone": "Malwa Plateau",
+    "lat": 22.7196,
+    "lon": 75.8577,
+    "asset_type": "Tractor_30HP",
+    "loan_amount_inr": 677000,
+    "is_thin_file": true,
+    "bureau_score": 686,
+    "obs_month": "2025-02",
+    "actual_default_90dpd": true,
+    "lead_days_before_default": 100,
+    "declared_land_ha": 4.18,
+    "gps_work_hull_ha": 6.38,
+    "gps_work_hull_polygon": [
+      [
+        22.64262,
+        75.93237
+      ],
+      [
+        22.6426,
+        75.93196
+      ],
+      [
+        22.64355,
+        75.93036
+      ],
+      [
+        22.64215,
+        75.92959
+      ],
+      [
+        22.6414,
+        75.93211
+      ],
+      [
+        22.64188,
+        75.93246
+      ],
+      [
+        22.64262,
+        75.93237
+      ]
+    ],
+    "s2_sample_granule": "SAR_FALLBACK",
+    "recommended_action": "Trigger 60-Day Harvest Moratorium + Krish-e Agronomy Visit + DiGiSENSE Service Check",
+    "timeline": [
+      {
+        "month": "2024-06",
+        "relative_month": -8,
+        "rain_mm": 191.4,
+        "rain_anomaly_pct": 23.8,
+        "soil_moisture_root": 0.33,
+        "s2_veg_pct": 31.9,
+        "s2_cloud_cover": 49.1,
+        "all_weather_orbital_index": 48.5,
+        "tractor_hrs_wk": 30.8,
+        "prithvi_pd": 0.084,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-07",
+        "relative_month": -7,
+        "rain_mm": 283.7,
+        "rain_anomaly_pct": -1.4,
+        "soil_moisture_root": 0.493,
+        "s2_veg_pct": 27.7,
+        "s2_cloud_cover": 53.5,
+        "all_weather_orbital_index": 66.4,
+        "tractor_hrs_wk": 33.9,
+        "prithvi_pd": 0.048,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-08",
+        "relative_month": -6,
+        "rain_mm": 313.4,
+        "rain_anomaly_pct": 6.0,
+        "soil_moisture_root": 0.479,
+        "s2_veg_pct": 23.6,
+        "s2_cloud_cover": 57.9,
+        "all_weather_orbital_index": 67.9,
+        "tractor_hrs_wk": 33.0,
+        "prithvi_pd": 0.035,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-09",
+        "relative_month": -5,
+        "rain_mm": 230.5,
+        "rain_anomaly_pct": -4.6,
+        "soil_moisture_root": 0.457,
+        "s2_veg_pct": 19.5,
+        "s2_cloud_cover": 62.3,
+        "all_weather_orbital_index": 69.7,
+        "tractor_hrs_wk": 32.2,
+        "prithvi_pd": 0.062,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-10",
+        "relative_month": -4,
+        "rain_mm": 25.2,
+        "rain_anomaly_pct": -2.1,
+        "soil_moisture_root": 0.362,
+        "s2_veg_pct": 35.6,
+        "s2_cloud_cover": 35.6,
+        "all_weather_orbital_index": 49.6,
+        "tractor_hrs_wk": 29.5,
+        "prithvi_pd": 0.11,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-11",
+        "relative_month": -3,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -20.4,
+        "soil_moisture_root": 0.281,
+        "s2_veg_pct": 18.2,
+        "s2_cloud_cover": 0.0,
+        "all_weather_orbital_index": 18.2,
+        "tractor_hrs_wk": 28.2,
+        "prithvi_pd": 0.06,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-12",
+        "relative_month": -2,
+        "rain_mm": 9.8,
+        "rain_anomaly_pct": -37.1,
+        "soil_moisture_root": 0.278,
+        "s2_veg_pct": 43.5,
+        "s2_cloud_cover": 20.8,
+        "all_weather_orbital_index": 45.0,
+        "tractor_hrs_wk": 23.8,
+        "prithvi_pd": 0.265,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-01",
+        "relative_month": -1,
+        "rain_mm": 1.6,
+        "rain_anomaly_pct": -68.8,
+        "soil_moisture_root": 0.278,
+        "s2_veg_pct": 40.3,
+        "s2_cloud_cover": 26.8,
+        "all_weather_orbital_index": 43.1,
+        "tractor_hrs_wk": 12.6,
+        "prithvi_pd": 0.498,
+        "emi_status": "Paid On-Time (Watch)"
+      },
+      {
+        "month": "2025-02",
+        "relative_month": 0,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -57.5,
+        "soil_moisture_root": 0.277,
+        "s2_veg_pct": 37.0,
+        "s2_cloud_cover": 32.8,
+        "all_weather_orbital_index": 41.5,
+        "tractor_hrs_wk": 10.8,
+        "prithvi_pd": 0.728,
+        "emi_status": "Paid On-Time (PRITHVI Alert!)"
+      },
+      {
+        "month": "2025-03",
+        "relative_month": 1,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -93.2,
+        "soil_moisture_root": 0.275,
+        "s2_veg_pct": 33.8,
+        "s2_cloud_cover": 38.8,
+        "all_weather_orbital_index": 40.1,
+        "tractor_hrs_wk": 10.2,
+        "prithvi_pd": 0.835,
+        "emi_status": "30+ DPD (First Bounce)"
+      },
+      {
+        "month": "2025-04",
+        "relative_month": 2,
+        "rain_mm": 0.8,
+        "rain_anomaly_pct": -57.2,
+        "soil_moisture_root": 0.273,
+        "s2_veg_pct": 30.6,
+        "s2_cloud_cover": 44.8,
+        "all_weather_orbital_index": 39.0,
+        "tractor_hrs_wk": 8.9,
+        "prithvi_pd": 0.913,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      },
+      {
+        "month": "2025-05",
+        "relative_month": 3,
+        "rain_mm": 37.1,
+        "rain_anomaly_pct": 93.1,
+        "soil_moisture_root": 0.27,
+        "s2_veg_pct": 27.4,
+        "s2_cloud_cover": 50.8,
+        "all_weather_orbital_index": 38.1,
+        "tractor_hrs_wk": 9.1,
+        "prithvi_pd": 0.943,
+        "emi_status": "90+ DPD (Traditional Bank Sees Now)"
+      }
+    ]
+  },
+  {
+    "loan_id": "MMFSL-005130",
+    "cleanroom_token": "CRTK_72fde92cd9270a38e3c2",
+    "district_id": "AP_GUNTUR",
+    "district_name": "Guntur",
+    "state": "Andhra Pradesh",
+    "agro_zone": "Coastal Krishna Belt",
+    "lat": 16.3067,
+    "lon": 80.4365,
+    "asset_type": "Tractor_55HP",
+    "loan_amount_inr": 567000,
+    "is_thin_file": true,
+    "bureau_score": -1,
+    "obs_month": "2024-10",
+    "actual_default_90dpd": false,
+    "lead_days_before_default": 0,
+    "declared_land_ha": 3.52,
+    "gps_work_hull_ha": 4.66,
+    "gps_work_hull_polygon": [
+      [
+        16.32338,
+        80.42529
+      ],
+      [
+        16.32377,
+        80.42507
+      ],
+      [
+        16.32228,
+        80.42362
+      ],
+      [
+        16.32146,
+        80.42373
+      ],
+      [
+        16.32155,
+        80.42426
+      ],
+      [
+        16.32185,
+        80.42534
+      ],
+      [
+        16.32338,
+        80.42529
+      ]
+    ],
+    "s2_sample_granule": "S2A_44QMD_20241001_0_L2A",
+    "recommended_action": "Eligible for 35 bps Connected-Asset Loyalty Discount & Top-Up Credit Line",
+    "timeline": [
+      {
+        "month": "2024-02",
+        "relative_month": -8,
+        "rain_mm": 11.1,
+        "rain_anomaly_pct": 56.6,
+        "soil_moisture_root": 0.281,
+        "s2_veg_pct": 22.1,
+        "s2_cloud_cover": 54.9,
+        "all_weather_orbital_index": 38.3,
+        "tractor_hrs_wk": 33.3,
+        "prithvi_pd": 0.057,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-03",
+        "relative_month": -7,
+        "rain_mm": 9.6,
+        "rain_anomaly_pct": -48.5,
+        "soil_moisture_root": 0.277,
+        "s2_veg_pct": 18.4,
+        "s2_cloud_cover": 62.4,
+        "all_weather_orbital_index": 38.5,
+        "tractor_hrs_wk": 34.6,
+        "prithvi_pd": 0.059,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-04",
+        "relative_month": -6,
+        "rain_mm": 11.6,
+        "rain_anomaly_pct": -52.2,
+        "soil_moisture_root": 0.277,
+        "s2_veg_pct": 14.7,
+        "s2_cloud_cover": 69.9,
+        "all_weather_orbital_index": 39.8,
+        "tractor_hrs_wk": 30.5,
+        "prithvi_pd": 0.064,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-05",
+        "relative_month": -5,
+        "rain_mm": 257.2,
+        "rain_anomaly_pct": 23.9,
+        "soil_moisture_root": 0.292,
+        "s2_veg_pct": 11.0,
+        "s2_cloud_cover": 77.5,
+        "all_weather_orbital_index": 45.1,
+        "tractor_hrs_wk": 36.3,
+        "prithvi_pd": 0.046,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-06",
+        "relative_month": -4,
+        "rain_mm": 259.8,
+        "rain_anomaly_pct": 74.7,
+        "soil_moisture_root": 0.353,
+        "s2_veg_pct": 7.4,
+        "s2_cloud_cover": 85.0,
+        "all_weather_orbital_index": 62.5,
+        "tractor_hrs_wk": 28.4,
+        "prithvi_pd": 0.038,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-07",
+        "relative_month": -3,
+        "rain_mm": 336.7,
+        "rain_anomaly_pct": 55.0,
+        "soil_moisture_root": 0.473,
+        "s2_veg_pct": 3.7,
+        "s2_cloud_cover": 92.5,
+        "all_weather_orbital_index": 85.5,
+        "tractor_hrs_wk": 32.5,
+        "prithvi_pd": 0.059,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-08",
+        "relative_month": -2,
+        "rain_mm": 225.6,
+        "rain_anomaly_pct": 42.8,
+        "soil_moisture_root": 0.376,
+        "s2_veg_pct": 0.0,
+        "s2_cloud_cover": 100.0,
+        "all_weather_orbital_index": 67.0,
+        "tractor_hrs_wk": 32.8,
+        "prithvi_pd": 0.031,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-09",
+        "relative_month": -1,
+        "rain_mm": 275.4,
+        "rain_anomaly_pct": 23.5,
+        "soil_moisture_root": 0.437,
+        "s2_veg_pct": 35.9,
+        "s2_cloud_cover": 78.6,
+        "all_weather_orbital_index": 83.3,
+        "tractor_hrs_wk": 28.8,
+        "prithvi_pd": 0.066,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-10",
+        "relative_month": 0,
+        "rain_mm": 110.7,
+        "rain_anomaly_pct": 9.5,
+        "soil_moisture_root": 0.386,
+        "s2_veg_pct": 36.5,
+        "s2_cloud_cover": 57.8,
+        "all_weather_orbital_index": 62.6,
+        "tractor_hrs_wk": 28.1,
+        "prithvi_pd": 0.033,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-11",
+        "relative_month": 1,
+        "rain_mm": 38.8,
+        "rain_anomaly_pct": 1.4,
+        "soil_moisture_root": 0.286,
+        "s2_veg_pct": 32.2,
+        "s2_cloud_cover": 52.7,
+        "all_weather_orbital_index": 43.3,
+        "tractor_hrs_wk": 30.7,
+        "prithvi_pd": 0.073,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-12",
+        "relative_month": 2,
+        "rain_mm": 108.4,
+        "rain_anomaly_pct": -12.1,
+        "soil_moisture_root": 0.326,
+        "s2_veg_pct": 40.6,
+        "s2_cloud_cover": 54.8,
+        "all_weather_orbital_index": 53.8,
+        "tractor_hrs_wk": 32.1,
+        "prithvi_pd": 0.037,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-01",
+        "relative_month": 3,
+        "rain_mm": 0.5,
+        "rain_anomaly_pct": 10.9,
+        "soil_moisture_root": 0.291,
+        "s2_veg_pct": 40.4,
+        "s2_cloud_cover": 51.4,
+        "all_weather_orbital_index": 47.7,
+        "tractor_hrs_wk": 32.9,
+        "prithvi_pd": 0.057,
+        "emi_status": "Paid On-Time"
+      }
+    ]
+  },
+  {
+    "loan_id": "MMFSL-002090",
+    "cleanroom_token": "CRTK_70ff17cb8fc8e69e09d4",
+    "district_id": "UP_LUCKNOW",
+    "district_name": "Lucknow",
+    "state": "Uttar Pradesh",
+    "agro_zone": "Central Gangetic Plain",
+    "lat": 26.8467,
+    "lon": 80.9462,
+    "asset_type": "Tractor_45HP",
+    "loan_amount_inr": 754000,
+    "is_thin_file": true,
+    "bureau_score": -1,
+    "obs_month": "2025-08",
+    "actual_default_90dpd": false,
+    "lead_days_before_default": 0,
+    "declared_land_ha": 1.43,
+    "gps_work_hull_ha": 2.31,
+    "gps_work_hull_polygon": [
+      [
+        26.80786,
+        81.0058
+      ],
+      [
+        26.80812,
+        81.00604
+      ],
+      [
+        26.80847,
+        81.00515
+      ],
+      [
+        26.80789,
+        81.00438
+      ],
+      [
+        26.80699,
+        81.00483
+      ],
+      [
+        26.80682,
+        81.00581
+      ],
+      [
+        26.80786,
+        81.0058
+      ]
+    ],
+    "s2_sample_granule": "S2A_44RNQ_20250802_0_L2A",
+    "recommended_action": "Eligible for 35 bps Connected-Asset Loyalty Discount & Top-Up Credit Line",
+    "timeline": [
+      {
+        "month": "2024-12",
+        "relative_month": -8,
+        "rain_mm": 4.9,
+        "rain_anomaly_pct": -81.3,
+        "soil_moisture_root": 0.167,
+        "s2_veg_pct": 11.0,
+        "s2_cloud_cover": 16.8,
+        "all_weather_orbital_index": 12.4,
+        "tractor_hrs_wk": 33.4,
+        "prithvi_pd": 0.045,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-01",
+        "relative_month": -7,
+        "rain_mm": 0.7,
+        "rain_anomaly_pct": -70.5,
+        "soil_moisture_root": 0.296,
+        "s2_veg_pct": 9.2,
+        "s2_cloud_cover": 26.7,
+        "all_weather_orbital_index": 21.7,
+        "tractor_hrs_wk": 32.6,
+        "prithvi_pd": 0.093,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-02",
+        "relative_month": -6,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -83.6,
+        "soil_moisture_root": 0.212,
+        "s2_veg_pct": 7.3,
+        "s2_cloud_cover": 36.7,
+        "all_weather_orbital_index": 16.4,
+        "tractor_hrs_wk": 33.1,
+        "prithvi_pd": 0.073,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-03",
+        "relative_month": -5,
+        "rain_mm": 0.3,
+        "rain_anomaly_pct": -95.0,
+        "soil_moisture_root": 0.171,
+        "s2_veg_pct": 5.5,
+        "s2_cloud_cover": 46.6,
+        "all_weather_orbital_index": 12.4,
+        "tractor_hrs_wk": 32.3,
+        "prithvi_pd": 0.044,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-04",
+        "relative_month": -4,
+        "rain_mm": 2.6,
+        "rain_anomaly_pct": -93.4,
+        "soil_moisture_root": 0.156,
+        "s2_veg_pct": 3.7,
+        "s2_cloud_cover": 56.5,
+        "all_weather_orbital_index": 10.6,
+        "tractor_hrs_wk": 36.0,
+        "prithvi_pd": 0.04,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-05",
+        "relative_month": -3,
+        "rain_mm": 21.6,
+        "rain_anomaly_pct": -50.9,
+        "soil_moisture_root": 0.151,
+        "s2_veg_pct": 1.8,
+        "s2_cloud_cover": 66.4,
+        "all_weather_orbital_index": 10.2,
+        "tractor_hrs_wk": 33.0,
+        "prithvi_pd": 0.067,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-06",
+        "relative_month": -2,
+        "rain_mm": 141.9,
+        "rain_anomaly_pct": 23.8,
+        "soil_moisture_root": 0.187,
+        "s2_veg_pct": 0.0,
+        "s2_cloud_cover": 76.3,
+        "all_weather_orbital_index": 18.9,
+        "tractor_hrs_wk": 30.3,
+        "prithvi_pd": 0.079,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-07",
+        "relative_month": -1,
+        "rain_mm": 197.0,
+        "rain_anomaly_pct": -19.1,
+        "soil_moisture_root": 0.321,
+        "s2_veg_pct": 2.8,
+        "s2_cloud_cover": 90.8,
+        "all_weather_orbital_index": 54.1,
+        "tractor_hrs_wk": 34.7,
+        "prithvi_pd": 0.05,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-08",
+        "relative_month": 0,
+        "rain_mm": 304.9,
+        "rain_anomaly_pct": -1.5,
+        "soil_moisture_root": 0.335,
+        "s2_veg_pct": 20.2,
+        "s2_cloud_cover": 82.9,
+        "all_weather_orbital_index": 59.1,
+        "tractor_hrs_wk": 32.0,
+        "prithvi_pd": 0.051,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-09",
+        "relative_month": 1,
+        "rain_mm": 94.8,
+        "rain_anomaly_pct": -21.8,
+        "soil_moisture_root": 0.231,
+        "s2_veg_pct": 66.2,
+        "s2_cloud_cover": 56.1,
+        "all_weather_orbital_index": 50.1,
+        "tractor_hrs_wk": 35.1,
+        "prithvi_pd": 0.02,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-10",
+        "relative_month": 2,
+        "rain_mm": 69.9,
+        "rain_anomaly_pct": -9.2,
+        "soil_moisture_root": 0.143,
+        "s2_veg_pct": 46.9,
+        "s2_cloud_cover": 31.0,
+        "all_weather_orbital_index": 36.2,
+        "tractor_hrs_wk": 32.6,
+        "prithvi_pd": 0.072,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-11",
+        "relative_month": 3,
+        "rain_mm": 0.1,
+        "rain_anomaly_pct": -42.9,
+        "soil_moisture_root": 0.148,
+        "s2_veg_pct": 11.7,
+        "s2_cloud_cover": 1.0,
+        "all_weather_orbital_index": 11.7,
+        "tractor_hrs_wk": 34.4,
+        "prithvi_pd": 0.065,
+        "emi_status": "Paid On-Time"
+      }
+    ]
+  },
+  {
+    "loan_id": "MMFSL-009400",
+    "cleanroom_token": "CRTK_5f5defa67dbdf386f75c",
+    "district_id": "PB_LUDHIANA",
+    "district_name": "Ludhiana",
+    "state": "Punjab",
+    "agro_zone": "Trans-Gangetic Irrigated",
+    "lat": 30.901,
+    "lon": 75.8573,
+    "asset_type": "Tractor_45HP",
+    "loan_amount_inr": 731000,
+    "is_thin_file": true,
+    "bureau_score": -1,
+    "obs_month": "2025-07",
+    "actual_default_90dpd": false,
+    "lead_days_before_default": 0,
+    "declared_land_ha": 3.21,
+    "gps_work_hull_ha": 6.42,
+    "gps_work_hull_polygon": [
+      [
+        30.84265,
+        75.88753
+      ],
+      [
+        30.84293,
+        75.88751
+      ],
+      [
+        30.84332,
+        75.88691
+      ],
+      [
+        30.84128,
+        75.88647
+      ],
+      [
+        30.84191,
+        75.88763
+      ],
+      [
+        30.8422,
+        75.88724
+      ],
+      [
+        30.84265,
+        75.88753
+      ]
+    ],
+    "s2_sample_granule": "S2B_43REQ_20250702_0_L2A",
+    "recommended_action": "Eligible for 35 bps Connected-Asset Loyalty Discount & Top-Up Credit Line",
+    "timeline": [
+      {
+        "month": "2024-11",
+        "relative_month": -8,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -34.9,
+        "soil_moisture_root": 0.269,
+        "s2_veg_pct": 6.1,
+        "s2_cloud_cover": 33.4,
+        "all_weather_orbital_index": 20.1,
+        "tractor_hrs_wk": 33.8,
+        "prithvi_pd": 0.084,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-12",
+        "relative_month": -7,
+        "rain_mm": 54.1,
+        "rain_anomaly_pct": 32.0,
+        "soil_moisture_root": 0.252,
+        "s2_veg_pct": 9.9,
+        "s2_cloud_cover": 13.4,
+        "all_weather_orbital_index": 14.4,
+        "tractor_hrs_wk": 30.4,
+        "prithvi_pd": 0.032,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-01",
+        "relative_month": -6,
+        "rain_mm": 24.1,
+        "rain_anomaly_pct": 12.7,
+        "soil_moisture_root": 0.28,
+        "s2_veg_pct": 8.4,
+        "s2_cloud_cover": 26.5,
+        "all_weather_orbital_index": 19.8,
+        "tractor_hrs_wk": 37.0,
+        "prithvi_pd": 0.021,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-02",
+        "relative_month": -5,
+        "rain_mm": 74.0,
+        "rain_anomaly_pct": 51.5,
+        "soil_moisture_root": 0.199,
+        "s2_veg_pct": 6.8,
+        "s2_cloud_cover": 39.7,
+        "all_weather_orbital_index": 15.4,
+        "tractor_hrs_wk": 31.0,
+        "prithvi_pd": 0.03,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-03",
+        "relative_month": -4,
+        "rain_mm": 15.8,
+        "rain_anomaly_pct": -7.1,
+        "soil_moisture_root": 0.204,
+        "s2_veg_pct": 5.3,
+        "s2_cloud_cover": 52.8,
+        "all_weather_orbital_index": 18.2,
+        "tractor_hrs_wk": 33.2,
+        "prithvi_pd": 0.054,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-04",
+        "relative_month": -3,
+        "rain_mm": 5.6,
+        "rain_anomaly_pct": 8.6,
+        "soil_moisture_root": 0.193,
+        "s2_veg_pct": 3.8,
+        "s2_cloud_cover": 65.9,
+        "all_weather_orbital_index": 18.8,
+        "tractor_hrs_wk": 29.2,
+        "prithvi_pd": 0.037,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-05",
+        "relative_month": -2,
+        "rain_mm": 29.7,
+        "rain_anomaly_pct": -46.1,
+        "soil_moisture_root": 0.233,
+        "s2_veg_pct": 2.2,
+        "s2_cloud_cover": 79.1,
+        "all_weather_orbital_index": 30.4,
+        "tractor_hrs_wk": 34.8,
+        "prithvi_pd": 0.081,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-06",
+        "relative_month": -1,
+        "rain_mm": 94.2,
+        "rain_anomaly_pct": 9.9,
+        "soil_moisture_root": 0.24,
+        "s2_veg_pct": 0.7,
+        "s2_cloud_cover": 92.2,
+        "all_weather_orbital_index": 34.1,
+        "tractor_hrs_wk": 34.8,
+        "prithvi_pd": 0.02,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-07",
+        "relative_month": 0,
+        "rain_mm": 167.4,
+        "rain_anomaly_pct": -4.1,
+        "soil_moisture_root": 0.302,
+        "s2_veg_pct": 41.5,
+        "s2_cloud_cover": 82.2,
+        "all_weather_orbital_index": 54.9,
+        "tractor_hrs_wk": 30.8,
+        "prithvi_pd": 0.057,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-08",
+        "relative_month": 1,
+        "rain_mm": 315.2,
+        "rain_anomaly_pct": 37.0,
+        "soil_moisture_root": 0.303,
+        "s2_veg_pct": 65.7,
+        "s2_cloud_cover": 75.0,
+        "all_weather_orbital_index": 59.9,
+        "tractor_hrs_wk": 33.3,
+        "prithvi_pd": 0.051,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-09",
+        "relative_month": 2,
+        "rain_mm": 138.5,
+        "rain_anomaly_pct": 31.0,
+        "soil_moisture_root": 0.242,
+        "s2_veg_pct": 70.1,
+        "s2_cloud_cover": 24.2,
+        "all_weather_orbital_index": 63.0,
+        "tractor_hrs_wk": 33.0,
+        "prithvi_pd": 0.051,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-10",
+        "relative_month": 3,
+        "rain_mm": 40.0,
+        "rain_anomaly_pct": 66.7,
+        "soil_moisture_root": 0.199,
+        "s2_veg_pct": 39.2,
+        "s2_cloud_cover": 5.5,
+        "all_weather_orbital_index": 38.6,
+        "tractor_hrs_wk": 29.6,
+        "prithvi_pd": 0.068,
+        "emi_status": "Paid On-Time"
+      }
+    ]
+  },
+  {
+    "loan_id": "MMFSL-001735",
+    "cleanroom_token": "CRTK_bc8b84598ebe313c0bf2",
+    "district_id": "RJ_KOTA",
+    "district_name": "Kota",
+    "state": "Rajasthan",
+    "agro_zone": "Hadoti Canal Belt",
+    "lat": 25.2138,
+    "lon": 75.8648,
+    "asset_type": "Rural_SUV_Bolero",
+    "loan_amount_inr": 822000,
+    "is_thin_file": true,
+    "bureau_score": -1,
+    "obs_month": "2024-10",
+    "actual_default_90dpd": false,
+    "lead_days_before_default": 0,
+    "declared_land_ha": 3.26,
+    "gps_work_hull_ha": 3.74,
+    "gps_work_hull_polygon": [
+      [
+        25.28474,
+        75.80557
+      ],
+      [
+        25.28467,
+        75.80512
+      ],
+      [
+        25.28294,
+        75.80516
+      ],
+      [
+        25.28274,
+        75.80538
+      ],
+      [
+        25.28323,
+        75.80606
+      ],
+      [
+        25.28347,
+        75.80601
+      ],
+      [
+        25.28474,
+        75.80557
+      ]
+    ],
+    "s2_sample_granule": "S2B_43REJ_20241005_0_L2A",
+    "recommended_action": "Eligible for 35 bps Connected-Asset Loyalty Discount & Top-Up Credit Line",
+    "timeline": [
+      {
+        "month": "2024-02",
+        "relative_month": -8,
+        "rain_mm": 4.9,
+        "rain_anomaly_pct": 32.3,
+        "soil_moisture_root": 0.324,
+        "s2_veg_pct": 15.9,
+        "s2_cloud_cover": 19.7,
+        "all_weather_orbital_index": 25.4,
+        "tractor_hrs_wk": 33.4,
+        "prithvi_pd": 0.051,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-03",
+        "relative_month": -7,
+        "rain_mm": 3.3,
+        "rain_anomaly_pct": -1.9,
+        "soil_moisture_root": 0.321,
+        "s2_veg_pct": 11.2,
+        "s2_cloud_cover": 14.5,
+        "all_weather_orbital_index": 18.7,
+        "tractor_hrs_wk": 36.9,
+        "prithvi_pd": 0.054,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-04",
+        "relative_month": -6,
+        "rain_mm": 0.1,
+        "rain_anomaly_pct": 12.0,
+        "soil_moisture_root": 0.281,
+        "s2_veg_pct": 6.5,
+        "s2_cloud_cover": 9.2,
+        "all_weather_orbital_index": 10.7,
+        "tractor_hrs_wk": 33.8,
+        "prithvi_pd": 0.044,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-05",
+        "relative_month": -5,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -78.4,
+        "soil_moisture_root": 0.278,
+        "s2_veg_pct": 1.9,
+        "s2_cloud_cover": 3.9,
+        "all_weather_orbital_index": 3.8,
+        "tractor_hrs_wk": 35.2,
+        "prithvi_pd": 0.053,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-06",
+        "relative_month": -4,
+        "rain_mm": 77.6,
+        "rain_anomaly_pct": -53.2,
+        "soil_moisture_root": 0.281,
+        "s2_veg_pct": 0.6,
+        "s2_cloud_cover": 38.4,
+        "all_weather_orbital_index": 20.2,
+        "tractor_hrs_wk": 35.7,
+        "prithvi_pd": 0.036,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-07",
+        "relative_month": -3,
+        "rain_mm": 341.2,
+        "rain_anomaly_pct": -26.5,
+        "soil_moisture_root": 0.445,
+        "s2_veg_pct": 13.5,
+        "s2_cloud_cover": 77.5,
+        "all_weather_orbital_index": 79.5,
+        "tractor_hrs_wk": 35.6,
+        "prithvi_pd": 0.03,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-08",
+        "relative_month": -2,
+        "rain_mm": 438.9,
+        "rain_anomaly_pct": -1.9,
+        "soil_moisture_root": 0.486,
+        "s2_veg_pct": 15.2,
+        "s2_cloud_cover": 93.2,
+        "all_weather_orbital_index": 87.3,
+        "tractor_hrs_wk": 33.5,
+        "prithvi_pd": 0.038,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-09",
+        "relative_month": -1,
+        "rain_mm": 212.7,
+        "rain_anomaly_pct": 12.2,
+        "soil_moisture_root": 0.429,
+        "s2_veg_pct": 39.3,
+        "s2_cloud_cover": 55.8,
+        "all_weather_orbital_index": 69.9,
+        "tractor_hrs_wk": 35.3,
+        "prithvi_pd": 0.074,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-10",
+        "relative_month": 0,
+        "rain_mm": 2.2,
+        "rain_anomaly_pct": 25.5,
+        "soil_moisture_root": 0.288,
+        "s2_veg_pct": 29.7,
+        "s2_cloud_cover": 18.9,
+        "all_weather_orbital_index": 34.2,
+        "tractor_hrs_wk": 34.4,
+        "prithvi_pd": 0.081,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-11",
+        "relative_month": 1,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": 2.1,
+        "soil_moisture_root": 0.318,
+        "s2_veg_pct": 13.9,
+        "s2_cloud_cover": 0.0,
+        "all_weather_orbital_index": 13.9,
+        "tractor_hrs_wk": 36.6,
+        "prithvi_pd": 0.037,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-12",
+        "relative_month": 2,
+        "rain_mm": 9.2,
+        "rain_anomaly_pct": -78.8,
+        "soil_moisture_root": 0.324,
+        "s2_veg_pct": 23.1,
+        "s2_cloud_cover": 10.6,
+        "all_weather_orbital_index": 27.4,
+        "tractor_hrs_wk": 30.0,
+        "prithvi_pd": 0.065,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-01",
+        "relative_month": 3,
+        "rain_mm": 6.7,
+        "rain_anomaly_pct": -55.0,
+        "soil_moisture_root": 0.368,
+        "s2_veg_pct": 19.4,
+        "s2_cloud_cover": 24.0,
+        "all_weather_orbital_index": 33.1,
+        "tractor_hrs_wk": 33.6,
+        "prithvi_pd": 0.071,
+        "emi_status": "Paid On-Time"
+      }
+    ]
+  },
+  {
+    "loan_id": "MMFSL-001189",
+    "cleanroom_token": "CRTK_16fa8129bfb0c7bd43a6",
+    "district_id": "MH_AHMEDNAGAR",
+    "district_name": "Ahmednagar",
+    "state": "Maharashtra",
+    "agro_zone": "Scarcity Zone",
+    "lat": 19.0948,
+    "lon": 74.748,
+    "asset_type": "Tractor_55HP",
+    "loan_amount_inr": 779000,
+    "is_thin_file": false,
+    "bureau_score": 785,
+    "obs_month": "2025-04",
+    "actual_default_90dpd": false,
+    "lead_days_before_default": 0,
+    "declared_land_ha": 1.65,
+    "gps_work_hull_ha": 2.88,
+    "gps_work_hull_polygon": [
+      [
+        19.14889,
+        74.70864
+      ],
+      [
+        19.14927,
+        74.70733
+      ],
+      [
+        19.14896,
+        74.70725
+      ],
+      [
+        19.14875,
+        74.70694
+      ],
+      [
+        19.14787,
+        74.70774
+      ],
+      [
+        19.14775,
+        74.70863
+      ],
+      [
+        19.14889,
+        74.70864
+      ]
+    ],
+    "s2_sample_granule": "SAR_FALLBACK",
+    "recommended_action": "Eligible for 35 bps Connected-Asset Loyalty Discount & Top-Up Credit Line",
+    "timeline": [
+      {
+        "month": "2024-08",
+        "relative_month": -8,
+        "rain_mm": 242.4,
+        "rain_anomaly_pct": 41.5,
+        "soil_moisture_root": 0.48,
+        "s2_veg_pct": 6.6,
+        "s2_cloud_cover": 91.6,
+        "all_weather_orbital_index": 86.0,
+        "tractor_hrs_wk": 31.6,
+        "prithvi_pd": 0.038,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-09",
+        "relative_month": -7,
+        "rain_mm": 168.1,
+        "rain_anomaly_pct": 14.1,
+        "soil_moisture_root": 0.444,
+        "s2_veg_pct": 43.0,
+        "s2_cloud_cover": 67.4,
+        "all_weather_orbital_index": 80.2,
+        "tractor_hrs_wk": 34.4,
+        "prithvi_pd": 0.07,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-10",
+        "relative_month": -6,
+        "rain_mm": 121.6,
+        "rain_anomaly_pct": 0.9,
+        "soil_moisture_root": 0.425,
+        "s2_veg_pct": 50.5,
+        "s2_cloud_cover": 45.6,
+        "all_weather_orbital_index": 69.9,
+        "tractor_hrs_wk": 34.5,
+        "prithvi_pd": 0.069,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-11",
+        "relative_month": -5,
+        "rain_mm": 0.1,
+        "rain_anomaly_pct": -16.0,
+        "soil_moisture_root": 0.291,
+        "s2_veg_pct": 26.3,
+        "s2_cloud_cover": 8.7,
+        "all_weather_orbital_index": 28.8,
+        "tractor_hrs_wk": 31.7,
+        "prithvi_pd": 0.049,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-12",
+        "relative_month": -4,
+        "rain_mm": 9.8,
+        "rain_anomaly_pct": 23.6,
+        "soil_moisture_root": 0.273,
+        "s2_veg_pct": 22.7,
+        "s2_cloud_cover": 21.0,
+        "all_weather_orbital_index": 28.3,
+        "tractor_hrs_wk": 27.1,
+        "prithvi_pd": 0.027,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-01",
+        "relative_month": -3,
+        "rain_mm": 0.5,
+        "rain_anomaly_pct": -25.5,
+        "soil_moisture_root": 0.279,
+        "s2_veg_pct": 21.3,
+        "s2_cloud_cover": 30.6,
+        "all_weather_orbital_index": 30.4,
+        "tractor_hrs_wk": 38.6,
+        "prithvi_pd": 0.07,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-02",
+        "relative_month": -2,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": 30.8,
+        "soil_moisture_root": 0.284,
+        "s2_veg_pct": 19.8,
+        "s2_cloud_cover": 40.3,
+        "all_weather_orbital_index": 33.0,
+        "tractor_hrs_wk": 35.2,
+        "prithvi_pd": 0.055,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-03",
+        "relative_month": -1,
+        "rain_mm": 0.0,
+        "rain_anomaly_pct": -44.0,
+        "soil_moisture_root": 0.28,
+        "s2_veg_pct": 18.4,
+        "s2_cloud_cover": 49.9,
+        "all_weather_orbital_index": 34.9,
+        "tractor_hrs_wk": 31.3,
+        "prithvi_pd": 0.04,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-04",
+        "relative_month": 0,
+        "rain_mm": 0.9,
+        "rain_anomaly_pct": -51.0,
+        "soil_moisture_root": 0.279,
+        "s2_veg_pct": 17.0,
+        "s2_cloud_cover": 59.5,
+        "all_weather_orbital_index": 37.2,
+        "tractor_hrs_wk": 30.3,
+        "prithvi_pd": 0.07,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-05",
+        "relative_month": 1,
+        "rain_mm": 255.8,
+        "rain_anomaly_pct": 200.0,
+        "soil_moisture_root": 0.373,
+        "s2_veg_pct": 15.5,
+        "s2_cloud_cover": 69.2,
+        "all_weather_orbital_index": 58.7,
+        "tractor_hrs_wk": 33.1,
+        "prithvi_pd": 0.06,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-06",
+        "relative_month": 2,
+        "rain_mm": 139.6,
+        "rain_anomaly_pct": 69.6,
+        "soil_moisture_root": 0.443,
+        "s2_veg_pct": 14.1,
+        "s2_cloud_cover": 78.8,
+        "all_weather_orbital_index": 80.1,
+        "tractor_hrs_wk": 32.3,
+        "prithvi_pd": 0.057,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-07",
+        "relative_month": 3,
+        "rain_mm": 165.7,
+        "rain_anomaly_pct": 12.6,
+        "soil_moisture_root": 0.467,
+        "s2_veg_pct": 3.8,
+        "s2_cloud_cover": 96.8,
+        "all_weather_orbital_index": 85.6,
+        "tractor_hrs_wk": 36.0,
+        "prithvi_pd": 0.083,
+        "emi_status": "Paid On-Time"
+      }
+    ]
+  },
+  {
+    "loan_id": "MMFSL-001447",
+    "cleanroom_token": "CRTK_56f1b4fcc97404f0997e",
+    "district_id": "TN_THANJAVUR",
+    "district_name": "Thanjavur",
+    "state": "Tamil Nadu",
+    "agro_zone": "Cauvery Delta",
+    "lat": 10.787,
+    "lon": 79.1378,
+    "asset_type": "Tractor_45HP",
+    "loan_amount_inr": 575000,
+    "is_thin_file": false,
+    "bureau_score": 790,
+    "obs_month": "2025-01",
+    "actual_default_90dpd": false,
+    "lead_days_before_default": 0,
+    "declared_land_ha": 0.71,
+    "gps_work_hull_ha": 0.86,
+    "gps_work_hull_polygon": [
+      [
+        10.71405,
+        79.16903
+      ],
+      [
+        10.71424,
+        79.16898
+      ],
+      [
+        10.71437,
+        79.16861
+      ],
+      [
+        10.71401,
+        79.16831
+      ],
+      [
+        10.714,
+        79.16818
+      ],
+      [
+        10.71338,
+        79.16839
+      ],
+      [
+        10.71405,
+        79.16903
+      ]
+    ],
+    "s2_sample_granule": "SAR_FALLBACK",
+    "recommended_action": "Eligible for 35 bps Connected-Asset Loyalty Discount & Top-Up Credit Line",
+    "timeline": [
+      {
+        "month": "2024-05",
+        "relative_month": -8,
+        "rain_mm": 365.4,
+        "rain_anomaly_pct": 71.7,
+        "soil_moisture_root": 0.211,
+        "s2_veg_pct": 46.0,
+        "s2_cloud_cover": 63.3,
+        "all_weather_orbital_index": 36.9,
+        "tractor_hrs_wk": 33.6,
+        "prithvi_pd": 0.03,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-06",
+        "relative_month": -7,
+        "rain_mm": 214.9,
+        "rain_anomaly_pct": 101.9,
+        "soil_moisture_root": 0.239,
+        "s2_veg_pct": 46.8,
+        "s2_cloud_cover": 62.2,
+        "all_weather_orbital_index": 42.5,
+        "tractor_hrs_wk": 27.7,
+        "prithvi_pd": 0.039,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-07",
+        "relative_month": -6,
+        "rain_mm": 68.2,
+        "rain_anomaly_pct": 101.7,
+        "soil_moisture_root": 0.175,
+        "s2_veg_pct": 47.6,
+        "s2_cloud_cover": 61.1,
+        "all_weather_orbital_index": 31.6,
+        "tractor_hrs_wk": 35.1,
+        "prithvi_pd": 0.061,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-08",
+        "relative_month": -5,
+        "rain_mm": 146.3,
+        "rain_anomaly_pct": 33.3,
+        "soil_moisture_root": 0.252,
+        "s2_veg_pct": 48.4,
+        "s2_cloud_cover": 60.0,
+        "all_weather_orbital_index": 45.5,
+        "tractor_hrs_wk": 30.0,
+        "prithvi_pd": 0.057,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-09",
+        "relative_month": -4,
+        "rain_mm": 26.7,
+        "rain_anomaly_pct": -25.2,
+        "soil_moisture_root": 0.186,
+        "s2_veg_pct": 49.2,
+        "s2_cloud_cover": 58.9,
+        "all_weather_orbital_index": 34.7,
+        "tractor_hrs_wk": 32.3,
+        "prithvi_pd": 0.02,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-10",
+        "relative_month": -3,
+        "rain_mm": 292.2,
+        "rain_anomaly_pct": -7.0,
+        "soil_moisture_root": 0.301,
+        "s2_veg_pct": 50.0,
+        "s2_cloud_cover": 57.7,
+        "all_weather_orbital_index": 54.4,
+        "tractor_hrs_wk": 33.2,
+        "prithvi_pd": 0.051,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-11",
+        "relative_month": -2,
+        "rain_mm": 322.1,
+        "rain_anomaly_pct": -1.6,
+        "soil_moisture_root": 0.308,
+        "s2_veg_pct": 40.9,
+        "s2_cloud_cover": 79.4,
+        "all_weather_orbital_index": 55.6,
+        "tractor_hrs_wk": 36.1,
+        "prithvi_pd": 0.064,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2024-12",
+        "relative_month": -1,
+        "rain_mm": 263.6,
+        "rain_anomaly_pct": 22.6,
+        "soil_moisture_root": 0.341,
+        "s2_veg_pct": 46.5,
+        "s2_cloud_cover": 66.7,
+        "all_weather_orbital_index": 61.4,
+        "tractor_hrs_wk": 33.7,
+        "prithvi_pd": 0.057,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-01",
+        "relative_month": 0,
+        "rain_mm": 71.6,
+        "rain_anomaly_pct": 27.1,
+        "soil_moisture_root": 0.278,
+        "s2_veg_pct": 47.4,
+        "s2_cloud_cover": 65.8,
+        "all_weather_orbital_index": 49.7,
+        "tractor_hrs_wk": 34.5,
+        "prithvi_pd": 0.05,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-02",
+        "relative_month": 1,
+        "rain_mm": 13.2,
+        "rain_anomaly_pct": 16.9,
+        "soil_moisture_root": 0.215,
+        "s2_veg_pct": 48.4,
+        "s2_cloud_cover": 64.9,
+        "all_weather_orbital_index": 38.2,
+        "tractor_hrs_wk": 34.6,
+        "prithvi_pd": 0.056,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-03",
+        "relative_month": 2,
+        "rain_mm": 39.7,
+        "rain_anomaly_pct": -33.2,
+        "soil_moisture_root": 0.207,
+        "s2_veg_pct": 49.3,
+        "s2_cloud_cover": 64.0,
+        "all_weather_orbital_index": 37.2,
+        "tractor_hrs_wk": 30.7,
+        "prithvi_pd": 0.071,
+        "emi_status": "Paid On-Time"
+      },
+      {
+        "month": "2025-04",
+        "relative_month": 3,
+        "rain_mm": 48.9,
+        "rain_anomaly_pct": -5.8,
+        "soil_moisture_root": 0.217,
+        "s2_veg_pct": 50.2,
+        "s2_cloud_cover": 63.1,
+        "all_weather_orbital_index": 39.6,
+        "tractor_hrs_wk": 33.3,
+        "prithvi_pd": 0.049,
+        "emi_status": "Paid On-Time"
+      }
+    ]
+  }
+]

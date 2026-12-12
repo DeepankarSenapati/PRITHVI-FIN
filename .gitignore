@@ -6,4 +6,5 @@ __pycache__/
 .DS_Store
 *.log
 .env
-data/raw/*.tmp
+data/raw/
+data/processed/prithvi_fin_loans_dataset.csv
